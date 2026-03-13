@@ -1,0 +1,3989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TypeScript Mastery — Beginner to Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:ital,wght@0,300;0,400;0,600;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════
+NAVIGATION
+══════════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo"><div class="ts-icon">TS</div> TypeScript Mastery</a>
+    <a href="#level-01" class="nav-link">Beginner</a>
+    <a href="#level-02" class="nav-link">Intermediate</a>
+    <a href="#level-03" class="nav-link">Advanced</a>
+    <a href="#level-04" class="nav-link">Pro</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#resources" class="nav-link">Resources</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <h1>TypeScript<br><span class="blue">Mastery Guide</span></h1>
+    <p class="hero-sub">From zero to production — every topic explained with depth, examples, gotchas &amp; real-world patterns</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">46</span><span class="stat-label">Topics</span></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">Levels</span></div>
+      <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Examples</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     MAIN GUIDE LAYOUT
+     ═══════════════════════════════════════════════════ -->
+<div class="guide-layout">
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-level">
+    <div class="sidebar-level-title lvl-beginner" onclick="toggleSidebar(this)">
+      Level 01 — Beginner <span class="arrow">▼</span>
+    </div>
+    <ul class="sidebar-topics" style="max-height:500px">
+      <li><a href="#t-01-01">01.01 Setup &amp; Tooling</a></li>
+      <li><a href="#t-01-02">01.02 Primitive Types</a></li>
+      <li><a href="#t-01-03">01.03 Type Annotations</a></li>
+      <li><a href="#t-01-04">01.04 Arrays &amp; Tuples</a></li>
+      <li><a href="#t-01-05">01.05 Object Types &amp; Interfaces</a></li>
+      <li><a href="#t-01-06">01.06 Union &amp; Intersection Types</a></li>
+      <li><a href="#t-01-07">01.07 Enums</a></li>
+      <li><a href="#t-01-08">01.08 Functions</a></li>
+      <li><a href="#t-01-09">01.09 Type Aliases vs Interfaces</a></li>
+      <li><a href="#t-01-10">01.10 Any, Unknown, Never, Void</a></li>
+    </ul>
+  </div>
+  <div class="sidebar-level">
+    <div class="sidebar-level-title lvl-intermediate" onclick="toggleSidebar(this)">
+      Level 02 — Intermediate <span class="arrow">▼</span>
+    </div>
+    <ul class="sidebar-topics" style="max-height:600px">
+      <li><a href="#t-02-01">02.01 Generics</a></li>
+      <li><a href="#t-02-02">02.02 Type Narrowing &amp; Guards</a></li>
+      <li><a href="#t-02-03">02.03 Utility Types</a></li>
+      <li><a href="#t-02-04">02.04 Mapped Types</a></li>
+      <li><a href="#t-02-05">02.05 Conditional Types</a></li>
+      <li><a href="#t-02-06">02.06 Template Literal Types</a></li>
+      <li><a href="#t-02-07">02.07 Classes</a></li>
+      <li><a href="#t-02-08">02.08 Modules &amp; Namespaces</a></li>
+      <li><a href="#t-02-09">02.09 Decorators</a></li>
+      <li><a href="#t-02-10">02.10 Error Handling Patterns</a></li>
+      <li><a href="#t-02-11">02.11 Async TypeScript</a></li>
+      <li><a href="#t-02-12">02.12 Declaration Files</a></li>
+    </ul>
+  </div>
+  <div class="sidebar-level">
+    <div class="sidebar-level-title lvl-advanced" onclick="toggleSidebar(this)">
+      Level 03 — Advanced <span class="arrow">▼</span>
+    </div>
+    <ul class="sidebar-topics" style="max-height:600px">
+      <li><a href="#t-03-01">03.01 Advanced Generics</a></li>
+      <li><a href="#t-03-02">03.02 Recursive Types</a></li>
+      <li><a href="#t-03-03">03.03 Type-Level Programming</a></li>
+      <li><a href="#t-03-04">03.04 Branded &amp; Nominal Types</a></li>
+      <li><a href="#t-03-05">03.05 Variance &amp; Covariance</a></li>
+      <li><a href="#t-03-06">03.06 Module Augmentation</a></li>
+      <li><a href="#t-03-07">03.07 Design Patterns</a></li>
+      <li><a href="#t-03-08">03.08 Zod &amp; Validation</a></li>
+      <li><a href="#t-03-09">03.09 TypeScript + React</a></li>
+      <li><a href="#t-03-10">03.10 Testing Typed Code</a></li>
+      <li><a href="#t-03-11">03.11 Compiler API</a></li>
+      <li><a href="#t-03-12">03.12 Performance &amp; Strict</a></li>
+    </ul>
+  </div>
+  <div class="sidebar-level">
+    <div class="sidebar-level-title lvl-pro" onclick="toggleSidebar(this)">
+      Level 04 — Pro <span class="arrow">▼</span>
+    </div>
+    <ul class="sidebar-topics" style="max-height:700px">
+      <li><a href="#t-04-01">04.01 Custom ESLint Rules</a></li>
+      <li><a href="#t-04-02">04.02 Custom Transformers</a></li>
+      <li><a href="#t-04-03">04.03 Monorepo Architecture</a></li>
+      <li><a href="#t-04-04">04.04 Type-Safe State Machines</a></li>
+      <li><a href="#t-04-05">04.05 GraphQL + TypeScript</a></li>
+      <li><a href="#t-04-06">04.06 Domain-Driven Design</a></li>
+      <li><a href="#t-04-07">04.07 Functional Programming</a></li>
+      <li><a href="#t-04-08">04.08 Advanced React Patterns</a></li>
+      <li><a href="#t-04-09">04.09 Publishing Libraries</a></li>
+      <li><a href="#t-04-10">04.10 CI/CD for TypeScript</a></li>
+      <li><a href="#t-04-11">04.11 Type System Internals</a></li>
+      <li><a href="#t-04-12">04.12 Contributing to DefinitelyTyped</a></li>
+    </ul>
+  </div>
+</aside>
+
+<!-- CONTENT AREA -->
+<main class="guide-content">
+
+<!-- ═══════════════════════════════════════════════════════════
+     LEVEL 01 — BEGINNER
+     ═══════════════════════════════════════════════════════════ -->
+<div id="level-01" class="level-header beginner">
+  <span class="level-badge beginner">Level 01</span>
+  <h2>Beginner — Foundations</h2>
+  <p>Weeks 1–4: Setup, primitives, type system basics, functions, and core patterns</p>
+  <button class="expand-all" data-level="01">Expand All ▼</button>
+</div>
+
+<!-- 01.01 -->
+<div class="topic" id="t-01-01">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.01</span>
+    <span class="topic-title">TypeScript Setup &amp; Tooling</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>TypeScript is a <strong>superset of JavaScript</strong> that adds static types. Code in <code>.ts</code> files is <strong>compiled</strong> (transpiled) to plain JavaScript by the TypeScript compiler (<code>tsc</code>). Types are erased at runtime — they only exist during development and compilation.</p>
+
+    <h4>Installing TypeScript</h4>
+<pre class="code"><code># Install globally
+npm install -g typescript
+
+# Or per-project (recommended)
+npm init -y
+npm install --save-dev typescript
+
+# Verify
+npx tsc --version</code></pre>
+
+    <h4>Initializing a Project — tsconfig.json</h4>
+<pre class="code"><code>npx tsc --init</code></pre>
+    <p>This creates <code>tsconfig.json</code>, the configuration file that controls compilation. Key options:</p>
+<pre class="code"><code>{
+  "compilerOptions": {
+    "target": "ES2022",    // JS version to compile to
+    "module": "NodeNext",  // Module system
+    "strict": true,        // Enable ALL strict type checks
+    "outDir": "./dist",    // Where compiled JS goes
+    "rootDir": "./src",    // Where your TS source lives
+    "esModuleInterop": true,
+    // Smooth interop with CommonJS
+    "skipLibCheck": true,  // Skip .d.ts checking (faster)
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    // Allow importing .json files
+    "declaration": true    // Generate .d.ts files
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}</code></pre>
+
+    <h4>The Compilation Pipeline</h4>
+<pre class="code"><code>.ts file  →  tsc (TypeScript Compiler)  →  .js file
+                  ↓
+          Type checking happens here
+          (errors reported, types erased)</code></pre>
+
+    <h4>Running TypeScript Directly with ts-node</h4>
+<pre class="code"><code>npm install --save-dev ts-node
+npx ts-node src/index.ts    # Compile + run in one step (dev only)</code></pre>
+
+    <h4>Example Workflow</h4>
+<pre class="code"><code>// src/index.ts
+const greeting: string = "Hello, TypeScript!";
+console.log(greeting);</code></pre>
+<pre class="code"><code>npx tsc                  # Compiles src/index.ts → dist/index.js
+node dist/index.js       # Runs the compiled JS
+# Output: Hello, TypeScript!</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: "strict": true</strong>
+      <p>Always enable <code>"strict": true</code> from day one. If you start without it and add it later, you'll face hundreds of errors in existing code. It enables <code>strictNullChecks</code>, <code>noImplicitAny</code>, <code>strictFunctionTypes</code>, and more.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World Pattern: Modern Dev Setup</strong>
+      <p>Most production projects use <strong>Vite</strong>, <strong>Next.js</strong>, or <strong>tsx</strong> (a faster ts-node alternative) instead of raw <code>tsc</code>. These handle compilation, bundling, and hot reload in one tool. But understanding <code>tsc</code> and <code>tsconfig.json</code> is essential — every tool builds on top of them.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.02 -->
+<div class="topic" id="t-01-02">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.02</span>
+    <span class="topic-title">Primitive Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>TypeScript has <strong>seven primitive types</strong> that mirror JavaScript's runtime primitives:</p>
+<pre class="code"><code>// string — textual data
+const name: string = "Alice";
+const template: string = `Hello, ${name}`;
+
+// number — integers and floats (no separate int/float)
+const age: number = 30;
+const price: number = 9.99;
+const hex: number = 0xff;
+const binary: number = 0b1010;
+
+// boolean — true or false
+const isActive: boolean = true;
+const hasPermission: boolean = false;
+
+// null — intentional absence of value
+const empty: null = null;
+
+// undefined — variable declared but not assigned
+const notAssigned: undefined = undefined;
+
+// symbol — unique, immutable identifier
+const id: symbol = Symbol("id");
+const anotherId: symbol = Symbol("id");
+console.log(id === anotherId); // false — every Symbol is unique
+
+// bigint — arbitrarily large integers (ES2020+)
+const huge: bigint = 9007199254740991n;
+const alsoHuge: bigint = BigInt("123456789012345678901234567890");</code></pre>
+
+    <h4>When to Use Each</h4>
+    <table class="guide-table">
+      <thead><tr><th>Type</th><th>Use Case</th></tr></thead>
+      <tbody>
+        <tr><td><code>string</code></td><td>Names, messages, IDs, any text</td></tr>
+        <tr><td><code>number</code></td><td>Counts, prices, measurements, calculations</td></tr>
+        <tr><td><code>boolean</code></td><td>Flags, toggles, conditions</td></tr>
+        <tr><td><code>null</code></td><td>"Known to be empty" — API returns, cleared state</td></tr>
+        <tr><td><code>undefined</code></td><td>"Not yet set" — optional params, uninitialized</td></tr>
+        <tr><td><code>symbol</code></td><td>Unique object keys, enum-like constants</td></tr>
+        <tr><td><code>bigint</code></td><td>Numbers beyond <code>Number.MAX_SAFE_INTEGER</code></td></tr>
+      </tbody>
+    </table>
+
+    <h4>Important: strictNullChecks</h4>
+<pre class="code"><code>let name: string = "Alice";
+name = null; // ❌ Type 'null' is not assignable
+name = undefined; // ❌ Error
+
+let maybeName: string | null = "Alice";
+maybeName = null; // ✅ Explicitly allowed</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: number vs Number</strong>
+      <p>Always use lowercase <code>number</code>, <code>string</code>, <code>boolean</code>. The uppercase versions (<code>Number</code>, <code>String</code>, <code>Boolean</code>) are wrapper objects — never use them as types. <code>typeof new Number(5)</code> is <code>"object"</code>, not <code>"number"</code>.</p>
+    </div>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: NaN and Infinity are numbers</strong>
+      <p><code>NaN</code> and <code>Infinity</code> are valid <code>number</code> values. TypeScript won't catch <code>const x: number = NaN;</code> — that's a runtime concern. Use <code>Number.isFinite()</code> to guard against it.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: null vs undefined Convention</strong>
+      <p>Many teams adopt a convention: use <code>undefined</code> for "not provided" (optional params, missing keys) and <code>null</code> for "explicitly empty" (cleared values, API responses). TypeScript's <code>strictNullChecks</code> enforces this distinction at compile time.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.03 -->
+<div class="topic" id="t-01-03">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.03</span>
+    <span class="topic-title">Type Annotations</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Type annotations explicitly tell TypeScript what type a value is. TypeScript can also <strong>infer</strong> types automatically when the answer is obvious.</p>
+
+    <h4>Explicit Annotations</h4>
+<pre class="code"><code>// Variable annotations
+let count: number = 0;
+let username: string = "bob";
+let isValid: boolean = true;
+
+// Function parameter and return type annotations
+function add(a: number, b: number): number {
+  return a + b;
+}
+
+// Arrow function annotations
+const multiply = (x: number, y: number): number =&gt; x * y;</code></pre>
+
+    <h4>Type Inference — When TypeScript Figures It Out</h4>
+<pre class="code"><code>// TypeScript infers these automatically — no annotation needed
+let count = 0;       // inferred: number
+let name = "Alice";  // inferred: string
+let isActive = true; // inferred: boolean
+let items = [1, 2, 3]; // inferred: number[]
+
+// Return type is inferred from the return statement
+function double(n: number) {
+  return n * 2; // return type inferred: number
+}</code></pre>
+
+    <h4>When to Annotate vs. When to Infer</h4>
+    <p><strong>Annotate:</strong></p>
+    <ul>
+      <li>Function parameters (TypeScript can't infer these)</li>
+      <li>Public API surfaces (exported functions, class methods)</li>
+      <li>When inference gives a wider type than you want</li>
+    </ul>
+    <p><strong>Let TypeScript Infer:</strong></p>
+    <ul>
+      <li>Local variables with obvious initial values</li>
+      <li>Return types of simple functions</li>
+      <li>Callback parameters (often inferred from context)</li>
+    </ul>
+<pre class="code"><code>// Parameter types must always be annotated
+function greet(name: string): string {
+  return `Hello, ${name}!`;
+}
+
+// Callback type is inferred from the array method
+const numbers = [1, 2, 3];
+const doubled = numbers.map(n =&gt; n * 2);
+// 'n' inferred as number
+
+// Sometimes you want to be more specific than inference
+let id: string | number = "abc";
+// Without annotation, inferred as just string</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Widening with let vs const</strong>
+      <p><code>const x = "hello"</code> gives type <code>"hello"</code> (literal). <code>let x = "hello"</code> gives type <code>string</code> (widened). If you need a specific literal type with <code>let</code>, annotate it: <code>let x: "hello" = "hello"</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Return Type Annotations on Public APIs</strong>
+      <p>Even though TypeScript can infer return types, always annotate them on exported functions. This prevents accidental return type changes from leaking into your public API, and helps IDE tooling display cleaner signatures.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.04 -->
+<div class="topic" id="t-01-04">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.04</span>
+    <span class="topic-title">Arrays &amp; Tuples</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Typed Arrays</h4>
+<pre class="code"><code>// Two syntax forms — identical in meaning
+const numbers: number[] = [1, 2, 3];
+const names: Array&lt;string&gt; = ["Alice", "Bob"];
+
+// Arrays of objects
+const users: { name: string; age: number }[] = [
+  { name: "Alice", age: 30 },
+  { name: "Bob", age: 25 },
+];
+
+// Readonly arrays — cannot push, pop, or modify
+const frozen: readonly number[] = [1, 2, 3];
+// frozen.push(4);  // ❌ Error
+// frozen[0] = 10;  // ❌ Error</code></pre>
+
+    <h4>Tuples — Fixed-Length, Fixed-Position Types</h4>
+<pre class="code"><code>// A tuple of [string, number]
+let person: [string, number] = ["Alice", 30];
+const first: string = person[0]; // ✅ string
+const second: number = person[1]; // ✅ number
+
+// Named tuple elements (for readability)
+type UserTuple = [name: string, age: number, isAdmin: boolean];
+const admin: UserTuple = ["Alice", 30, true];
+
+// Optional tuple elements
+type Response = [number, string, string?];
+const ok: Response = [200, "OK"];
+const err: Response = [404, "Not Found", "/missing-page"];
+
+// Rest elements in tuples
+type StringsThenNumber = [...string[], number];
+const val: StringsThenNumber = ["a", "b", "c", 42];
+
+// Readonly tuples
+type Point = readonly [number, number];
+const origin: Point = [0, 0];
+// origin[0] = 5;  // ❌ Error</code></pre>
+
+    <h4>Practical Tuple Use Cases</h4>
+<pre class="code"><code>// Returning multiple values (like React's useState)
+function useState&lt;T&gt;(initial: T): [T, (newVal: T) =&gt; void] {
+  let state = initial;
+  const setter = (newVal: T) =&gt; { state = newVal; };
+  return [state, setter];
+}
+const [count, setCount] = useState(0);
+
+// CSV row representation
+type CSVRow = [id: number, name: string, email: string];
+const rows: CSVRow[] = [
+  [1, "Alice", "alice@example.com"],
+  [2, "Bob", "bob@example.com"],
+];</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Tuples allow push()</strong>
+      <p>TypeScript does NOT prevent <code>tuple.push()</code> at compile time! A <code>[string, number]</code> tuple can have items pushed to it. Use <code>readonly</code> tuples to fully prevent mutation: <code>const t: readonly [string, number] = ["a", 1];</code></p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: as const for Tuple Inference</strong>
+      <p>Use <code>as const</code> to get tuple types from array literals: <code>const sizes = ["sm", "md", "lg"] as const;</code> gives type <code>readonly ["sm", "md", "lg"]</code> instead of <code>string[]</code>. Essential for creating union types from arrays.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.05 -->
+<div class="topic" id="t-01-05">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.05</span>
+    <span class="topic-title">Object Types &amp; Interfaces</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Defining Object Shapes</h4>
+<pre class="code"><code>// Using a type alias
+type User = {
+  name: string;
+  age: number;
+  email: string;
+};
+
+// Using an interface
+interface Product {
+  id: number;
+  title: string;
+  price: number;
+}
+
+const user: User = { name: "Alice", age: 30, email: "alice@example.com" };
+const item: Product = { id: 1, title: "Widget", price: 9.99 };</code></pre>
+
+    <h4>Optional &amp; Readonly Properties</h4>
+<pre class="code"><code>interface Config {
+  host: string;
+  port: number;
+  ssl?: boolean; // Optional
+  timeout?: number;
+}
+
+interface Point {
+  readonly x: number;
+  readonly y: number;
+}
+
+const origin: Point = { x: 0, y: 0 };
+// origin.x = 5; // ❌ Cannot assign to 'x'</code></pre>
+
+    <h4>Index Signatures — Dynamic Keys</h4>
+<pre class="code"><code>interface Dictionary {
+  [key: string]: string;
+}
+
+const colors: Dictionary = {
+  red: "#ff0000",
+  green: "#00ff00",
+  blue: "#0000ff",
+};
+
+// Numeric index signature
+interface StringArray {
+  [index: number]: string;
+}
+const myArr: StringArray = ["hello", "world"];</code></pre>
+
+    <h4>Extending Interfaces</h4>
+<pre class="code"><code>interface Animal {
+  name: string;
+  sound(): string;
+}
+
+interface Dog extends Animal {
+  breed: string;
+  fetch(): void;
+}
+
+const rex: Dog = {
+  name: "Rex",
+  breed: "German Shepherd",
+  sound() { return "Woof!"; },
+  fetch() { console.log("Fetching!"); },
+};</code></pre>
+
+    <h4>Intersection of Object Types</h4>
+<pre class="code"><code>type HasId = { id: number };
+type HasName = { name: string };
+type Entity = HasId &amp; HasName;
+
+const entity: Entity = { id: 1, name: "Thing" };</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Excess Property Checks</strong>
+      <p>Object literals get special checking — TypeScript flags extra properties: <code>const c: Config = { host: "x", port: 3, color: "red" }</code> errors. But assigning from a variable skips this: <code>const obj = { host: "x", port: 3, color: "red" }; const c: Config = obj;</code> works fine. This catches typos in direct config objects.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Record&lt;K, V&gt; vs Index Signatures</strong>
+      <p>Prefer <code>Record&lt;string, User&gt;</code> over <code>{ [key: string]: User }</code> — it's more readable and works better with mapped types. Use index signatures only when you need to mix known and dynamic properties.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.06 -->
+<div class="topic" id="t-01-06">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.06</span>
+    <span class="topic-title">Union &amp; Intersection Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Union Types (<code>|</code>) — "One of These"</h4>
+<pre class="code"><code>// Variable can hold a string OR a number
+let id: string | number;
+id = "abc"; // ✅
+id = 123;   // ✅
+
+// Function accepting multiple types
+function printId(id: string | number): void {
+  console.log(`ID: ${id}`);
+}</code></pre>
+
+    <h4>Narrowing Union Types</h4>
+<pre class="code"><code>function format(value: string | number): string {
+  if (typeof value === "string") {
+    return value.toUpperCase();   // TS knows: string
+  } else {
+    return value.toFixed(2); // TS knows: number
+  }
+}
+
+// Literal union types — restrict to specific values
+type Direction = "north" | "south" | "east" | "west";
+type HttpStatus = 200 | 301 | 404 | 500;
+
+function move(direction: Direction) {
+  console.log(`Moving ${direction}`);
+}
+move("north"); // ✅
+// move("up"); // ❌</code></pre>
+
+    <h4>Intersection Types (<code>&amp;</code>) — "All of These Combined"</h4>
+<pre class="code"><code>type HasEmail = { email: string };
+type HasRole = { role: "admin" | "user" };
+type AdminUser = HasEmail &amp; HasRole;
+
+const admin: AdminUser = {
+  email: "admin@example.com",
+  role: "admin",
+};
+// Must have BOTH email AND role</code></pre>
+
+    <h4>Union vs. Intersection</h4>
+<pre class="code"><code>// Union: can be A OR B
+type StringOrNumber = string | number;
+
+// Intersection: must be A AND B
+type Named = { name: string };
+type Aged = { age: number };
+type Person = Named &amp; Aged;
+
+const p: Person = { name: "Alice", age: 30 }; // ✅ both required</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Intersection of Primitives</strong>
+      <p><code>string &amp; number</code> results in <code>never</code> — no value can be both a string and a number simultaneously. Intersections of incompatible primitives silently become <code>never</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Discriminated Unions</strong>
+      <p>The most important union pattern: add a <code>kind</code> or <code>type</code> literal field to each variant. TypeScript narrows automatically in <code>switch</code> statements: <code>type Shape = { kind: "circle"; r: number } | { kind: "square"; s: number }</code>. This is the foundation of type-safe state management.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.07 -->
+<div class="topic" id="t-01-07">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.07</span>
+    <span class="topic-title">Enums</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Enums define a <strong>set of named constants</strong>.</p>
+
+    <h4>Numeric Enums</h4>
+<pre class="code"><code>enum Direction {
+  Up,      // 0
+  Down,    // 1
+  Left,    // 2
+  Right,   // 3
+}
+
+const move: Direction = Direction.Up;
+console.log(move);      // 0
+console.log(Direction[0]); // "Up" — reverse mapping
+
+// Custom starting value
+enum StatusCode {
+  OK = 200,
+  NotFound = 404,
+  ServerError = 500,
+}</code></pre>
+
+    <h4>String Enums</h4>
+<pre class="code"><code>enum Color {
+  Red = "RED",
+  Green = "GREEN",
+  Blue = "BLUE",
+}
+const favorite: Color = Color.Red;
+console.log(favorite); // "RED"
+// No reverse mapping for string enums</code></pre>
+
+    <h4>Const Enums — Inlined for Performance</h4>
+<pre class="code"><code>const enum HttpMethod {
+  GET = "GET",
+  POST = "POST",
+  PUT = "PUT",
+  DELETE = "DELETE",
+}
+
+const method = HttpMethod.GET;
+// Compiled JS: const method = "GET";
+// No enum object at runtime</code></pre>
+
+    <h4>When to Prefer Union Types Over Enums</h4>
+<pre class="code"><code>// Often a union type is simpler and more idiomatic:
+type Direction = "up" | "down" | "left" | "right";
+
+// Benefits: no runtime code, works with string literals, simpler
+function move(dir: Direction) {
+  // You get autocomplete and type safety — same as enums
+}
+
+// Use enums when:
+// - You need reverse mapping (numeric enums)
+// - Working with frameworks that expect them (Angular, NestJS)
+// - You want namespace-like grouping of related constants</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Numeric Enum Pitfall</strong>
+      <p>Numeric enums accept ANY number at runtime: <code>const d: Direction = 42;</code> compiles without error! String enums don't have this problem. Always prefer string enums or union types if you want strict safety.</p>
+    </div>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: const enum + isolatedModules</strong>
+      <p>If you use Babel or <code>isolatedModules: true</code> (common in Vite/Next.js), <code>const enum</code> won't work because each file is compiled independently. Use regular enums or union types instead.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Union Types Are Preferred</strong>
+      <p>The TypeScript community increasingly prefers <code>type Status = "idle" | "loading" | "success" | "error"</code> over enums. Union types have zero runtime cost, work with JSON naturally, and are easier to compose.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.08 -->
+<div class="topic" id="t-01-08">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.08</span>
+    <span class="topic-title">Functions in TypeScript</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Basic Typed Functions</h4>
+<pre class="code"><code>function add(a: number, b: number): number {
+  return a + b;
+}
+
+const subtract = (a: number, b: number): number =&gt; a - b;
+
+// Function type expression
+type MathFn = (a: number, b: number) =&gt; number;
+const multiply: MathFn = (a, b) =&gt; a * b;
+// Params inferred from type</code></pre>
+
+    <h4>Optional and Default Parameters</h4>
+<pre class="code"><code>function greet(name: string, greeting?: string): string {
+  return `${greeting ?? "Hello"}, ${name}!`;
+}
+greet("Alice");     // "Hello, Alice!"
+greet("Alice", "Hey"); // "Hey, Alice!"
+
+function connect(host: string, port: number = 3000): void {
+  console.log(`Connecting to ${host}:${port}`);
+}
+connect("localhost"); // port defaults to 3000</code></pre>
+
+    <h4>Rest Parameters</h4>
+<pre class="code"><code>function sum(...numbers: number[]): number {
+  return numbers.reduce((total, n) =&gt; total + n, 0);
+}
+sum(1, 2, 3);     // 6
+sum(10, 20, 30, 40); // 100</code></pre>
+
+    <h4>Function Overloads</h4>
+<pre class="code"><code>// Overload signatures (no body)
+function parse(input: string): number;
+function parse(input: number): string;
+
+// Implementation signature (must handle all overloads)
+function parse(input: string | number): string | number {
+  if (typeof input === "string") return parseInt(input, 10);
+  return input.toString();
+}
+
+const a = parse("42"); // TypeScript knows: number
+const b = parse(42);   // TypeScript knows: string</code></pre>
+
+    <h4>void and never Return Types</h4>
+<pre class="code"><code>// void — function doesn't return a meaningful value
+function logMessage(msg: string): void {
+  console.log(msg);
+}
+
+// never — function NEVER returns (throws or infinite loop)
+function throwError(msg: string): never {
+  throw new Error(msg);
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Overload Resolution</strong>
+      <p>The implementation signature is NOT visible to callers. Only the overload signatures matter. Also, TypeScript tries overloads top-to-bottom — put more specific signatures first. The implementation must be compatible with ALL overloads.</p>
+    </div>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: void callbacks can return values</strong>
+      <p><code>type Cb = () =&gt; void;</code> allows the implementation to return anything — the return value is just ignored. This is by design so <code>forEach(arr.push)</code> works, since <code>push</code> returns a number but <code>forEach</code> expects <code>() =&gt; void</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Prefer Union Params Over Overloads</strong>
+      <p>Often a single signature with union params is cleaner than overloads. Use overloads only when the <em>return type changes</em> based on the input type. For same-return-type cases, a union parameter + narrowing is simpler.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.09 -->
+<div class="topic" id="t-01-09">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.09</span>
+    <span class="topic-title">Type Aliases vs Interfaces</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Both <code>type</code> and <code>interface</code> can describe object shapes, but they behave differently in important ways.</p>
+
+    <h4>Declaration Merging (Interfaces Only)</h4>
+<pre class="code"><code>// Interfaces with the same name MERGE automatically
+interface User { name: string; }
+interface User { age: number; }
+// User is now { name: string; age: number }
+
+// Type aliases CANNOT merge — redeclaring is an error
+// type User = { name: string };
+// type User = { age: number }; // ❌ Duplicate identifier</code></pre>
+
+    <h4>Extending / Inheriting</h4>
+<pre class="code"><code>// Interface extends interface
+interface Animal { name: string; }
+interface Dog extends Animal { breed: string; }
+
+// Type extends type (using intersection)
+type Animal2 = { name: string };
+type Dog2 = Animal2 &amp; { breed: string };
+
+// Interface extends type  ✅
+type Legs = { legCount: number };
+interface Spider extends Legs { species: string; }
+
+// Type intersects interface  ✅
+interface Wings { wingspan: number }
+type Bird = Wings &amp; { canFly: boolean };</code></pre>
+
+    <h4>Things Only <code>type</code> Can Do</h4>
+<pre class="code"><code>// Primitive aliases
+type ID = string;
+type Coordinate = number;
+
+// Union types
+type Result = "success" | "failure";
+type StringOrNumber = string | number;
+
+// Tuple types
+type Pair = [string, number];
+
+// Mapped types and conditional types
+type MyReadonly&lt;T&gt; = { readonly [K in keyof T]: T[K] };</code></pre>
+
+    <h4>Practical Guideline</h4>
+    <table class="guide-table">
+      <thead><tr><th>Use <code>interface</code> when…</th><th>Use <code>type</code> when…</th></tr></thead>
+      <tbody>
+        <tr><td>Defining object shapes / contracts</td><td>Defining unions, tuples, mapped types</td></tr>
+        <tr><td>Working with classes (<code>implements</code>)</td><td>Creating primitive aliases</td></tr>
+        <tr><td>Library authors (declaration merging)</td><td>Composing types with <code>&amp;</code></td></tr>
+        <tr><td>OOP-style code</td><td>Functional-style code</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Error Messages Differ</strong>
+      <p>Interfaces produce cleaner error messages showing the interface name. Type aliases with intersections can produce long, hard-to-read expanded types in errors. When debugging complex types, interfaces sometimes provide better DX.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Pick One Convention</strong>
+      <p>Most teams pick one and stick with it: "use <code>interface</code> for objects, <code>type</code> for everything else." This reduces bikeshedding. Libraries that need declaration merging (like Express middleware) should always use interfaces for extensible types.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 01.10 -->
+<div class="topic" id="t-01-10">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">01.10</span>
+    <span class="topic-title">Any, Unknown, Never, Void</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>These are TypeScript's <strong>special types</strong> with unique safety properties.</p>
+
+    <h4><code>any</code> — The Escape Hatch (Avoid!)</h4>
+<pre class="code"><code>let value: any = 42;
+value = "hello"; // ✅ No error
+value = true;    // ✅ No error
+value.foo.bar.baz(); // ✅ No error at compile time
+// — but CRASHES at runtime!
+// `any` disables ALL type checking. Avoid it.</code></pre>
+
+    <h4><code>unknown</code> — The Safe Alternative to <code>any</code></h4>
+<pre class="code"><code>let value: unknown = 42;
+value = "hello"; // ✅ Can assign anything
+
+// But you CANNOT use it without narrowing first:
+// value.toUpperCase(); // ❌ Error: Object is of type 'unknown'
+
+if (typeof value === "string") {
+  console.log(value.toUpperCase());
+  // ✅ Now TS knows it's a string
+}
+
+// Use `unknown` for values from external sources
+function processInput(data: unknown): string {
+  if (typeof data === "string") return data;
+  if (typeof data === "number") return data.toString();
+  throw new Error("Unsupported type");
+}</code></pre>
+
+    <h4><code>never</code> — The Impossible Type</h4>
+<pre class="code"><code>function fail(message: string): never {
+  throw new Error(message);
+}
+
+// Exhaustive checking — ensuring all cases are handled
+type Shape = "circle" | "square" | "triangle";
+
+function area(shape: Shape): number {
+  switch (shape) {
+    case "circle":    return Math.PI * 100;
+    case "square":    return 100;
+    case "triangle":  return 50;
+    default:
+      // If we add a new shape but forget to handle it,
+      // TypeScript errors HERE because shape won't be `never`
+      const exhaustive: never = shape;
+      throw new Error(`Unhandled: ${exhaustive}`);
+  }
+}</code></pre>
+
+    <h4><code>void</code> — No Return Value</h4>
+<pre class="code"><code>function log(msg: string): void {
+  console.log(msg);
+}
+
+// void vs undefined — important distinction:
+type CallbackA = () =&gt; void;
+type CallbackB = () =&gt; undefined;
+
+// A void callback CAN return a value (it's just ignored)
+const nums: number[] = [];
+const cb: CallbackA = () =&gt; nums.push(1);
+// push returns number, OK
+
+// An undefined callback MUST return undefined
+// const cb2: CallbackB = () =&gt; nums.push(1); // ❌ Error</code></pre>
+
+    <h4>Summary Table</h4>
+    <table class="guide-table">
+      <thead><tr><th>Type</th><th>Assignable From</th><th>Use Without Narrowing</th><th>Use Case</th></tr></thead>
+      <tbody>
+        <tr><td><code>any</code></td><td>Everything</td><td>Yes (unsafe!)</td><td>Migration only, last resort</td></tr>
+        <tr><td><code>unknown</code></td><td>Everything</td><td>No — must narrow</td><td>External data, safe any</td></tr>
+        <tr><td><code>never</code></td><td>Nothing</td><td>N/A (no value exists)</td><td>Exhaustive checks, throws</td></tr>
+        <tr><td><code>void</code></td><td><code>undefined</code></td><td>Limited</td><td>Function return types</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: any is Contagious</strong>
+      <p><code>any</code> spreads silently: <code>const x: any = 5; const y = x + 1;</code> — <code>y</code> is now <code>any</code> too. One <code>any</code> can propagate through your entire codebase. Use the <code>no-explicit-any</code> ESLint rule to catch it.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: unknown for API Responses</strong>
+      <p>Always type <code>fetch</code> responses and <code>JSON.parse</code> results as <code>unknown</code>, then validate with Zod or type guards. Never trust external data: <code>const data: unknown = await response.json();</code></p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     LEVEL 02 — INTERMEDIATE
+     ═══════════════════════════════════════════════════════════ -->
+<div id="level-02" class="level-header intermediate">
+  <span class="level-badge intermediate">Level 02</span>
+  <h2>Intermediate — Type System Depth</h2>
+  <p>Weeks 5–10: Generics, narrowing, utility types, mapped types, conditional types, and more</p>
+  <button class="expand-all" data-level="02">Expand All ▼</button>
+</div>
+
+<!-- 02.01 -->
+<div class="topic" id="t-02-01">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.01</span>
+    <span class="topic-title">Generics</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Generics let you write <strong>reusable code that works with multiple types</strong> while maintaining type safety.</p>
+
+    <h4>The Problem Without Generics</h4>
+<pre class="code"><code>// Without generics — you lose type information
+function firstElement(arr: any[]): any {
+  return arr[0];
+}
+const result = firstElement([1, 2, 3]);
+// type is `any` — we lost the `number` info</code></pre>
+
+    <h4>Generic Functions</h4>
+<pre class="code"><code>// With generics — T is a type parameter (placeholder)
+function firstElement&lt;T&gt;(arr: T[]): T | undefined {
+  return arr[0];
+}
+
+const num = firstElement([1, 2, 3]);  // T inferred as number
+const str = firstElement(["a", "b"]); // T inferred as string
+const explicit = firstElement&lt;boolean&gt;([true]);
+// Explicitly specify T</code></pre>
+
+    <h4>Generic Constraints</h4>
+<pre class="code"><code>// Constrain T to types that have a `.length` property
+function longest&lt;T extends { length: number }&gt;(a: T, b: T): T {
+  return a.length &gt;= b.length ? a : b;
+}
+
+longest("hello", "hi");  // ✅ strings have .length
+longest([1, 2, 3], [4, 5]); // ✅ arrays have .length
+// longest(10, 20);
+// ❌ numbers don't have .length</code></pre>
+
+    <h4>Generic Interfaces and Types</h4>
+<pre class="code"><code>// Generic interface
+interface ApiResponse&lt;T&gt; {
+  data: T;
+  status: number;
+  message: string;
+}
+
+const userResponse: ApiResponse&lt;{ name: string }&gt; = {
+  data: { name: "Alice" },
+  status: 200,
+  message: "OK",
+};
+
+// Generic type alias
+type Pair&lt;A, B&gt; = { first: A; second: B };
+const pair: Pair&lt;string, number&gt; = { first: "age", second: 30 };</code></pre>
+
+    <h4>Default Type Parameters</h4>
+<pre class="code"><code>interface Container&lt;T = string&gt; {
+  value: T;
+}
+
+const box: Container = { value: "hello" };
+// T defaults to string
+const numBox: Container&lt;number&gt; = { value: 42 };
+// Override the default</code></pre>
+
+    <h4>Generic Classes</h4>
+<pre class="code"><code>class Stack&lt;T&gt; {
+  private items: T[] = [];
+
+  push(item: T): void {
+    this.items.push(item);
+  }
+  pop(): T | undefined {
+    return this.items.pop();
+  }
+  peek(): T | undefined { return this.items[this.items.length - 1]; }
+}
+
+const numberStack = new Stack&lt;number&gt;();
+numberStack.push(1);
+numberStack.push(2);
+const top = numberStack.pop();
+// type: number | undefined</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Over-Constraining Generics</strong>
+      <p>Don't add unnecessary constraints. <code>&lt;T extends object&gt;</code> when you only need <code>&lt;T&gt;</code> prevents primitives from being passed. Only constrain when you actually access specific properties of <code>T</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Generic API Wrappers</strong>
+      <p>Wrap your API calls in generic functions: <code>async function fetchJson&lt;T&gt;(url: string): Promise&lt;T&gt;</code>. This pattern is used everywhere in production — React Query, tRPC, and Axios all rely on generics to propagate types from API schemas to UI components.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.02 -->
+<div class="topic" id="t-02-02">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.02</span>
+    <span class="topic-title">Type Narrowing &amp; Guards</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Narrowing is how TypeScript refines a <strong>broad type into a more specific one</strong> within a code block.</p>
+
+    <h4><code>typeof</code> Narrowing</h4>
+<pre class="code"><code>function padLeft(value: string | number, padding: string | number): string {
+  if (typeof padding === "number") {
+    return " ".repeat(padding) + value;
+    // padding is `number` here
+  }
+  return padding + value;
+  // padding is `string` here
+}</code></pre>
+
+    <h4><code>instanceof</code> Narrowing</h4>
+<pre class="code"><code>class Dog { bark() { return "Woof!"; } }
+class Cat { meow() { return "Meow!"; } }
+
+function speak(animal: Dog | Cat): string {
+  if (animal instanceof Dog) {
+    return animal.bark();  // TypeScript knows: Dog
+  }
+  return animal.meow();   // TypeScript knows: Cat
+}</code></pre>
+
+    <h4><code>in</code> Operator Narrowing</h4>
+<pre class="code"><code>type Fish = { swim: () =&gt; void };
+type Bird = { fly: () =&gt; void };
+
+function move(animal: Fish | Bird) {
+  if ("swim" in animal) {
+    animal.swim(); // TypeScript knows: Fish
+  } else {
+    animal.fly();  // TypeScript knows: Bird
+  }
+}</code></pre>
+
+    <h4>Discriminated Unions (Most Powerful Pattern)</h4>
+<pre class="code"><code>type Circle = { kind: "circle"; radius: number };
+type Square = { kind: "square"; side: number };
+type Triangle = { kind: "triangle"; base: number; height: number };
+type Shape = Circle | Square | Triangle;
+
+function area(shape: Shape): number {
+  switch (shape.kind) {
+    case "circle":   return Math.PI * shape.radius ** 2;
+    case "square":   return shape.side ** 2;
+    case "triangle": return 0.5 * shape.base * shape.height;
+  }
+}</code></pre>
+
+    <h4>User-Defined Type Predicates</h4>
+<pre class="code"><code>interface User { name: string; email: string; }
+
+function isUser(value: unknown): value is User {
+  return (
+    typeof value === "object" &amp;&amp;
+    value !== null &amp;&amp;
+    "name" in value &amp;&amp;
+    "email" in value &amp;&amp;
+    typeof (value as User).name === "string" &amp;&amp;
+    typeof (value as User).email === "string"
+  );
+}
+
+function processData(data: unknown) {
+  if (isUser(data)) {
+    console.log(data.name);
+    // ✅ TypeScript knows `data` is `User`
+  }
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Type Predicates Can Lie</strong>
+      <p>TypeScript trusts your type predicates completely. If <code>isUser</code> returns <code>true</code> but the value isn't actually a <code>User</code>, TypeScript won't catch it. Always validate thoroughly inside predicate functions.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Discriminated Unions Everywhere</strong>
+      <p>Redux actions, API responses, form states, route params — discriminated unions are the backbone of type-safe TypeScript applications. Always add a <code>type</code> or <code>kind</code> field to related object shapes.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.03 -->
+<div class="topic" id="t-02-03">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.03</span>
+    <span class="topic-title">Utility Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>TypeScript provides <strong>built-in generic types</strong> that transform existing types.</p>
+
+    <h4><code>Partial&lt;T&gt;</code> — Make All Properties Optional</h4>
+<pre class="code"><code>interface User { name: string; age: number; email: string; }
+
+type PartialUser = Partial&lt;User&gt;;
+// { name?: string; age?: number; email?: string }
+
+function updateUser(user: User, updates: Partial&lt;User&gt;): User {
+  return { ...user, ...updates };
+}
+const updated = updateUser(user, { age: 31 });
+// Only update age</code></pre>
+
+    <h4><code>Required&lt;T&gt;</code> &amp; <code>Readonly&lt;T&gt;</code></h4>
+<pre class="code"><code>interface Config { host?: string; port?: number; }
+type FullConfig = Required&lt;Config&gt;;
+// { host: string; port: number }
+
+type ReadonlyUser = Readonly&lt;User&gt;;
+const u: ReadonlyUser = { name: "Alice", age: 30, email: "a@b.com" };
+// u.name = "Bob"; // ❌ Cannot assign</code></pre>
+
+    <h4><code>Pick&lt;T, K&gt;</code> &amp; <code>Omit&lt;T, K&gt;</code></h4>
+<pre class="code"><code>type UserPreview = Pick&lt;User, "name" | "email"&gt;;
+// { name: string; email: string }
+
+type UserWithoutEmail = Omit&lt;User, "email"&gt;;
+// { name: string; age: number }</code></pre>
+
+    <h4><code>Exclude</code>, <code>Extract</code>, <code>NonNullable</code></h4>
+<pre class="code"><code>type T = "a" | "b" | "c" | "d";
+type WithoutAB = Exclude&lt;T, "a" | "b"&gt;; // "c" | "d"
+type OnlyAB = Extract&lt;T, "a" | "b"&gt;;   // "a" | "b"
+
+type MaybeString = string | null | undefined;
+type DefiniteString = NonNullable&lt;MaybeString&gt;;
+// string</code></pre>
+
+    <h4><code>ReturnType&lt;T&gt;</code> &amp; <code>Parameters&lt;T&gt;</code></h4>
+<pre class="code"><code>function createUser(name: string, age: number) {
+  return { name, age, id: Math.random() };
+}
+
+type UserReturn = ReturnType&lt;typeof createUser&gt;;
+// { name: string; age: number; id: number }
+
+type UserParams = Parameters&lt;typeof createUser&gt;;
+// [name: string, age: number]</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Readonly Is Shallow</strong>
+      <p><code>Readonly&lt;T&gt;</code> only makes top-level properties readonly. Nested objects are still mutable. For deep immutability, use <code>DeepReadonly</code> (custom type) or libraries like Immer.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Partial for Update Operations</strong>
+      <p>Every update/patch API endpoint should accept <code>Partial&lt;Entity&gt;</code>. Combined with <code>Omit</code> to remove non-updatable fields: <code>type UpdateUser = Partial&lt;Omit&lt;User, "id" | "createdAt"&gt;&gt;</code>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.04 -->
+<div class="topic" id="t-02-04">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.04</span>
+    <span class="topic-title">Mapped Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Mapped types let you <strong>create new types by transforming each property</strong> of an existing type.</p>
+
+    <h4>Basic Syntax</h4>
+<pre class="code"><code>// How Partial&lt;T&gt; works internally:
+type MyPartial&lt;T&gt; = { [K in keyof T]?: T[K] };
+
+// Make every property readonly
+type MyReadonly&lt;T&gt; = { readonly [K in keyof T]: T[K] };
+
+interface User { name: string; age: number; }
+type ReadonlyUser = MyReadonly&lt;User&gt;;
+// { readonly name: string; readonly age: number }</code></pre>
+
+    <h4>Removing Modifiers with <code>-</code></h4>
+<pre class="code"><code>// Remove readonly from all properties
+type Mutable&lt;T&gt; = { -readonly [K in keyof T]: T[K] };
+
+// Remove optional from all properties (how Required&lt;T&gt; works)
+type Concrete&lt;T&gt; = { [K in keyof T]-?: T[K] };</code></pre>
+
+    <h4>Key Remapping with <code>as</code></h4>
+<pre class="code"><code>// Create getter methods for every property
+type Getters&lt;T&gt; = {
+  [K in keyof T as `get${Capitalize&lt;string &amp; K&gt;}`]: () =&gt; T[K];
+};
+
+interface Person { name: string; age: number; }
+type PersonGetters = Getters&lt;Person&gt;;
+// { getName: () =&gt; string; getAge: () =&gt; number; }
+
+// Filter out properties by remapping to `never`
+type RemoveKind&lt;T&gt; = { [K in keyof T as Exclude&lt;K, "kind"&gt;]: T[K] };</code></pre>
+
+    <h4>Practical: Form Errors</h4>
+<pre class="code"><code>type FormErrors&lt;T&gt; = { [K in keyof T]?: string };
+
+interface LoginForm { email: string; password: string; }
+type LoginErrors = FormErrors&lt;LoginForm&gt;;
+// { email?: string; password?: string }</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Mapped Types Don't Add New Keys</strong>
+      <p><code>[K in keyof T]</code> only iterates over existing keys. To add new keys, use intersection: <code>MyMapped&lt;T&gt; &amp; { newProp: string }</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: API Response Wrappers</strong>
+      <p>Use mapped types to automatically generate loading/error states: <code>type AsyncState&lt;T&gt; = { [K in keyof T]: { data: T[K]; loading: boolean; error: string | null } }</code>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.05 -->
+<div class="topic" id="t-02-05">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.05</span>
+    <span class="topic-title">Conditional Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Conditional types let types <strong>branch based on a condition</strong>, like an <code>if/else</code> for types.</p>
+
+    <h4>Basic Syntax</h4>
+<pre class="code"><code>type IsString&lt;T&gt; = T extends string ? "yes" : "no";
+
+type A = IsString&lt;string&gt;; // "yes"
+type B = IsString&lt;number&gt;; // "no"</code></pre>
+
+    <h4>Distributive Conditional Types</h4>
+<pre class="code"><code>// When applied to a union, conditional types distribute over each member:
+type ToArray&lt;T&gt; = T extends unknown ? T[] : never;
+
+type Result = ToArray&lt;string | number&gt;;
+// string[] | number[]  (distributes over the union)</code></pre>
+
+    <h4>The <code>infer</code> Keyword — Extract Types</h4>
+<pre class="code"><code>// Extract the return type of a function
+type MyReturnType&lt;T&gt; =
+  T extends (...args: any[]) =&gt; infer R ? R : never;
+type A = MyReturnType&lt;() =&gt; string&gt;; // string
+
+// Extract element type from an array
+type ElementOf&lt;T&gt; = T extends (infer E)[] ? E : never;
+type C = ElementOf&lt;string[]&gt;; // string
+
+// Extract promise value
+type Unwrap&lt;T&gt; = T extends Promise&lt;infer V&gt; ? V : T;
+type E = Unwrap&lt;Promise&lt;string&gt;&gt;; // string
+type F = Unwrap&lt;number&gt;; // number</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Distribution Can Surprise You</strong>
+      <p>Conditional types distribute over naked type parameters. To prevent this, wrap both sides in a tuple: <code>[T] extends [string] ? ... : ...</code>. Without this, <code>string | number</code> gets checked member-by-member.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: API Return Type Inference</strong>
+      <p>Use conditional types with <code>infer</code> to automatically extract types from existing libraries. <code>type QueryData&lt;T&gt; = T extends { data: infer D } ? D : never</code> lets you pull data types from React Query results.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.06 -->
+<div class="topic" id="t-02-06">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.06</span>
+    <span class="topic-title">Template Literal Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Build <strong>string types from patterns</strong> using template literal syntax.</p>
+
+    <h4>Basic Template Literal Types</h4>
+<pre class="code"><code>type Greeting = `Hello, ${string}`;
+const a: Greeting = "Hello, World"; // ✅
+// const c: Greeting = "Goodbye"; // ❌
+
+// Combining literal unions — creates all combinations
+type Color = "red" | "green" | "blue";
+type Size = "sm" | "md" | "lg";
+type ClassName = `${Size}-${Color}`;
+// "sm-red" | "sm-green" | "sm-blue"
+// | "md-red" | ...</code></pre>
+
+    <h4>Event Name Types</h4>
+<pre class="code"><code>type EventName&lt;T extends string&gt; = `on${Capitalize&lt;T&gt;}`;
+
+type ClickEvent = EventName&lt;"click"&gt;; // "onClick"
+type HoverEvent = EventName&lt;"hover"&gt;; // "onHover"</code></pre>
+
+    <h4>Intrinsic String Manipulation Types</h4>
+<pre class="code"><code>type Upper = Uppercase&lt;"hello"&gt;;  // "HELLO"
+type Lower = Lowercase&lt;"HELLO"&gt;;  // "hello"
+type Cap = Capitalize&lt;"hello"&gt;;   // "Hello"
+type Uncap = Uncapitalize&lt;"Hello"&gt;; // "hello"</code></pre>
+
+    <h4>Typed Event Emitter Keys</h4>
+<pre class="code"><code>type PropEventName&lt;T&gt; = {
+  [K in keyof T as `on${Capitalize&lt;string &amp; K&gt;}Changed`]:
+    (newValue: T[K]) =&gt; void;
+};
+
+interface UserProps { name: string; age: number; }
+type UserEvents = PropEventName&lt;UserProps&gt;;
+// { onNameChanged: (newValue: string) =&gt; void;
+//   onAgeChanged: (newValue: number) =&gt; void; }</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Combinatorial Explosion</strong>
+      <p>Combining large unions creates the Cartesian product. <code>`${A}-${B}-${C}`</code> with 10 members each produces 1000 types. This can slow down the compiler significantly.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Type-Safe CSS Class Names</strong>
+      <p>Tailwind-like utility classes: <code>type Spacing = `${"m" | "p"}${"t" | "b" | "l" | "r" | ""}-${1 | 2 | 3 | 4}`</code>. This catches typos in class names at compile time.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.07 -->
+<div class="topic" id="t-02-07">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.07</span>
+    <span class="topic-title">Classes in TypeScript</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Access Modifiers</h4>
+<pre class="code"><code>class BankAccount {
+  public owner: string;    // Accessible everywhere (default)
+  private balance: number;  // Only inside THIS class
+  protected accountType: string; // This class + subclasses
+
+  constructor(owner: string, initialBalance: number) {
+    this.owner = owner;
+    this.balance = initialBalance;
+    this.accountType = "checking";
+  }
+
+  public deposit(amount: number): void {
+    this.balance += amount;
+  }
+  public getBalance(): number {
+    return this.balance;
+  }
+}
+
+const account = new BankAccount("Alice", 1000);
+account.owner;     // ✅ public
+// account.balance;   // ❌ private
+account.getBalance(); // ✅ 1000</code></pre>
+
+    <h4>Constructor Shorthand (Parameter Properties)</h4>
+<pre class="code"><code>class User {
+  constructor(
+    public name: string,
+    public email: string,
+    private password: string,
+    readonly id: number = Math.random()
+  ) {}
+  // Fields are automatically declared and assigned!
+}
+
+const user = new User("Alice", "a@b.com", "secret123");
+user.name; // "Alice"
+// user.password; // ❌ private</code></pre>
+
+    <h4>Abstract Classes</h4>
+<pre class="code"><code>abstract class Shape {
+  abstract area(): number;
+  abstract perimeter(): number;
+
+  describe(): string {
+    return `Area: ${this.area()}, ` +
+      `Perimeter: ${this.perimeter()}`;
+  }
+}
+
+class Circle extends Shape {
+  constructor(private radius: number) { super(); }
+  area(): number {
+    return Math.PI * this.radius ** 2;
+  }
+  perimeter(): number {
+    return 2 * Math.PI * this.radius;
+  }
+}
+
+// const shape = new Shape(); // ❌ Cannot instantiate abstract
+const circle = new Circle(5);
+circle.describe();
+// "Area: 78.54, Perimeter: 31.42"</code></pre>
+
+    <h4>Implementing Interfaces</h4>
+<pre class="code"><code>interface Serializable { serialize(): string; }
+interface Loggable { log(): void; }
+
+class Product implements Serializable, Loggable {
+  constructor(public name: string, public price: number) {}
+  serialize(): string {
+    return JSON.stringify({
+      name: this.name,
+      price: this.price,
+    });
+  }
+  log(): void {
+    console.log(`Product: ${this.name} ($${this.price})`);
+  }
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: private vs #private</strong>
+      <p>TypeScript's <code>private</code> is only compile-time — at runtime, the property is accessible. Use JavaScript's native <code>#field</code> for true runtime privacy. Class fields with <code>#</code> are invisible to reflection and can't be accessed from outside the class.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Constructor Shorthand Is Standard</strong>
+      <p>Parameter properties (<code>constructor(public name: string)</code>) are used in nearly every TypeScript class. NestJS services, Angular components, and Express middleware all use this pattern extensively.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.08 -->
+<div class="topic" id="t-02-08">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.08</span>
+    <span class="topic-title">Modules &amp; Namespaces</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>ES Module Syntax</h4>
+<pre class="code"><code>// math.ts — named exports
+export function add(a: number, b: number): number { return a + b; }
+export const PI = 3.14159;
+export default class Calculator { /* ... */ }
+
+// app.ts — imports
+import Calculator, { add, PI } from "./math";
+import * as MathUtils from "./math";</code></pre>
+
+    <h4>Module Resolution in tsconfig.json</h4>
+<pre class="code"><code>{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "baseUrl": "./src",
+    "paths": {
+      "@utils/*": ["utils/*"] // Path alias
+      "@models/*": ["models/*"]
+    }
+  }
+}</code></pre>
+
+    <h4>Ambient Modules — Typing Non-TS Files</h4>
+<pre class="code"><code>// declarations.d.ts
+declare module "*.css" {
+  const content: Record&lt;string, string&gt;;
+  export default content;
+}
+
+declare module "*.png" {
+  const src: string;
+  export default src;
+}</code></pre>
+
+    <h4>Namespaces (Legacy — Prefer ES Modules)</h4>
+<pre class="code"><code>namespace Validation {
+  export interface Validator { isValid(s: string): boolean; }
+  export class EmailValidator implements Validator {
+    isValid(s: string): boolean { return s.includes("@"); }
+  }
+}
+
+const validator = new Validation.EmailValidator();
+validator.isValid("test@example.com");
+// true</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Path Aliases Need Runtime Support</strong>
+      <p>TypeScript's <code>paths</code> in tsconfig only work at compile time. At runtime you need <code>tsconfig-paths</code>, bundler aliases (Webpack/Vite), or <code>moduleNameMapper</code> in Jest to resolve <code>@utils/foo</code> imports.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Barrel Files</strong>
+      <p>Create <code>index.ts</code> files that re-export from a folder: <code>export { UserService } from './user.service'</code>. This simplifies imports but be careful — it can hurt tree-shaking if your bundler isn't configured properly.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.09 -->
+<div class="topic" id="t-02-09">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.09</span>
+    <span class="topic-title">Decorators</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Decorators are <strong>functions that modify classes, methods, or properties</strong> at design time. Widely used in NestJS, Angular, and TypeORM.</p>
+
+    <h4>Class Decorator</h4>
+<pre class="code"><code>function Sealed(constructor: Function) {
+  Object.seal(constructor);
+  Object.seal(constructor.prototype);
+}
+
+@Sealed
+class BugReport {
+  title: string;
+  constructor(t: string) { this.title = t; }
+}</code></pre>
+
+    <h4>Method Decorator</h4>
+<pre class="code"><code>function Log(target: any, propertyKey: string, descriptor: PropertyDescriptor) {
+  const original = descriptor.value;
+  descriptor.value = function (...args: any[]) {
+    console.log(`Calling ${propertyKey} with args:`, args);
+    const result = original.apply(this, args);
+    console.log(`${propertyKey} returned:`, result);
+    return result;
+  };
+}
+
+class Calculator {
+  @Log
+  add(a: number, b: number): number { return a + b; }
+}
+
+const calc = new Calculator();
+calc.add(2, 3);
+// Console: Calling add with args: [2, 3]
+// Console: add returned: 5</code></pre>
+
+    <h4>Decorator Factories (Configurable)</h4>
+<pre class="code"><code>function Controller(basePath: string) {
+  return function (constructor: Function) {
+    Reflect.defineMetadata("basePath", basePath, constructor);
+  };
+}
+
+function Get(path: string) {
+  return function (target: any, propertyKey: string) {
+    Reflect.defineMetadata(
+      "route",
+      { method: "GET", path },
+      target,
+      propertyKey
+    );
+  };
+}
+
+@Controller("/users")
+class UserController {
+  @Get("/") getAll() { /* ... */ }
+  @Get("/:id") getById() { /* ... */ }
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Two Decorator Standards</strong>
+      <p>TypeScript has legacy decorators (<code>experimentalDecorators: true</code>) and TC39 Stage 3 decorators (TS 5.0+). They are <strong>not compatible</strong>. NestJS/Angular use legacy decorators. Check which standard your framework expects.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: NestJS Routing</strong>
+      <p>NestJS's entire architecture is built on decorators: <code>@Controller()</code>, <code>@Get()</code>, <code>@Injectable()</code>, <code>@Body()</code>. Decorators turn plain classes into HTTP controllers, dependency-injected services, and more.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.10 -->
+<div class="topic" id="t-02-10">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.10</span>
+    <span class="topic-title">Error Handling Patterns</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Result Type with Discriminated Unions</h4>
+<pre class="code"><code>type Success&lt;T&gt; = { ok: true; value: T };
+type Failure&lt;E&gt; = { ok: false; error: E };
+type Result&lt;T, E = Error&gt; = Success&lt;T&gt; | Failure&lt;E&gt;;
+
+function divide(a: number, b: number): Result&lt;number, string&gt; {
+  if (b === 0) return { ok: false, error: "Division by zero" };
+  return { ok: true, value: a / b };
+}
+
+const result = divide(10, 0);
+if (result.ok) {
+  console.log(result.value); // TS knows: number
+} else {
+  console.log(result.error); // TS knows: string
+}</code></pre>
+
+    <h4>Never-Throw Pattern for APIs</h4>
+<pre class="code"><code>class AppError {
+  constructor(
+    public code: string,
+    public message: string,
+    public statusCode: number
+  ) {}
+}
+
+type ApiResult&lt;T&gt; =
+  | { success: true; data: T }
+  | { success: false; error: AppError };
+
+async function fetchUser(id: string): Promise&lt;ApiResult&lt;User&gt;&gt; {
+  try {
+    const response = await fetch(`/api/users/${encodeURIComponent(id)}`);
+    if (!response.ok) {
+      return {
+        success: false,
+        error: new AppError(
+          "NOT_FOUND", "User not found", 404
+        ),
+      };
+    }
+    const data = await response.json();
+    return { success: true, data };
+  } catch {
+    return {
+      success: false,
+      error: new AppError(
+        "NETWORK", "Network error", 500
+      ),
+    };
+  }
+}</code></pre>
+
+    <h4>Typed <code>catch</code> Blocks</h4>
+<pre class="code"><code>// catch parameter is `unknown` (since TS 4.4) — must narrow before using
+async function riskyOperation() {
+  try {
+    await someApi();
+  } catch (error: unknown) {
+    if (error instanceof Error) {
+      console.log(error.message);
+    } else {
+      console.log("Unknown error:", String(error));
+    }
+  }
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: catch(e) Is unknown, Not any</strong>
+      <p>Since TS 4.4, <code>catch(e)</code> types <code>e</code> as <code>unknown</code> (with <code>useUnknownInCatchVariables</code>). Older code using <code>catch (e) { e.message }</code> will break. Always narrow with <code>instanceof Error</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Result Types Over Exceptions</strong>
+      <p>Libraries like <code>neverthrow</code> and <code>ts-results</code> provide production-ready Result types. They force callers to handle errors, making error paths visible in the type system instead of hidden in try/catch blocks.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.11 -->
+<div class="topic" id="t-02-11">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.11</span>
+    <span class="topic-title">Async TypeScript</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Typed Promises</h4>
+<pre class="code"><code>function fetchData(): Promise&lt;string&gt; {
+  return new Promise((resolve) =&gt; {
+    setTimeout(() =&gt; resolve("data loaded"), 1000);
+  });
+}
+
+async function getUser(
+  id: number
+): Promise&lt;{ name: string; id: number }&gt; {
+  const response = await fetch(
+    `/api/users/${id}`
+  );
+  return response.json();
+}</code></pre>
+
+    <h4>Typed Fetch Wrapper</h4>
+<pre class="code"><code>async function typedFetch&lt;T&gt;(url: string): Promise&lt;T&gt; {
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`HTTP error! status: ${response.status}`);
+  }
+  return response.json() as Promise&lt;T&gt;;
+}
+
+interface User { id: number; name: string; email: string; }
+const user = await typedFetch&lt;User&gt;("/api/users/1");</code></pre>
+
+    <h4>Parallel Async with Type Safety</h4>
+<pre class="code"><code>async function loadDashboard() {
+  // Promise.all preserves tuple types
+  const [users, posts, comments] = await Promise.all([
+    typedFetch&lt;User[]&gt;("/api/users"),
+    typedFetch&lt;Post[]&gt;("/api/posts"),
+    typedFetch&lt;Comment[]&gt;("/api/comments"),
+  ]);
+  // Each variable is correctly typed!
+}</code></pre>
+
+    <h4><code>Awaited&lt;T&gt;</code> Utility Type</h4>
+<pre class="code"><code>type A = Awaited&lt;Promise&lt;string&gt;&gt;;
+// string
+type B = Awaited&lt;Promise&lt;Promise&lt;number&gt;&gt;&gt;;
+// number (deeply unwraps)
+type C = Awaited&lt;string | Promise&lt;boolean&gt;&gt;;
+// string | boolean</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: fetch().json() Returns any</strong>
+      <p><code>response.json()</code> returns <code>Promise&lt;any&gt;</code>. Always cast or validate: <code>response.json() as Promise&lt;T&gt;</code> or better, use Zod to validate the response at runtime.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: AbortController for Timeouts</strong>
+      <p>Always add timeouts to fetch calls in production: create an <code>AbortController</code>, set a <code>setTimeout(() =&gt; controller.abort(), ms)</code>, and pass <code>{ signal: controller.signal }</code> to fetch. Clean up with <code>clearTimeout</code> in a <code>finally</code> block.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 02.12 -->
+<div class="topic" id="t-02-12">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">02.12</span>
+    <span class="topic-title">Declaration Files (.d.ts)</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Declaration files describe <strong>the shape of JavaScript code</strong> so TypeScript can type-check it.</p>
+
+    <h4>Writing a Declaration File</h4>
+<pre class="code"><code>// utils.d.ts
+declare function greet(name: string): string;
+declare const VERSION: string;
+
+declare interface Config {
+  host: string;
+  port: number;
+  debug?: boolean;
+}
+
+declare class Logger {
+  constructor(prefix: string);
+  log(message: string): void;
+  error(message: string): void;
+}</code></pre>
+
+    <h4>@types Packages — DefinitelyTyped</h4>
+<pre class="code"><code># Install types for packages that don't ship their own
+npm install --save-dev @types/express @types/node @types/lodash</code></pre>
+
+    <h4>Module Augmentation</h4>
+<pre class="code"><code>// Extend Express's Request type
+import "express";
+
+declare module "express" {
+  interface Request {
+    user?: { id: string; role: string; };
+  }
+}
+// Now req.user is typed in all middleware</code></pre>
+
+    <h4>Global Augmentation</h4>
+<pre class="code"><code>declare global {
+  interface Window {
+    analytics: {
+      track(event: string, data?: Record&lt;string, unknown&gt;): void;
+    };
+  }
+
+  namespace NodeJS {
+    interface ProcessEnv {
+      DATABASE_URL: string;
+      API_KEY: string;
+      NODE_ENV: "development" | "production" | "test";
+    }
+  }
+}
+export {}; // File must be a module</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: export {} Is Required</strong>
+      <p>Files with <code>declare global</code> must be modules (have at least one <code>import</code> or <code>export</code>). Without <code>export {}</code>, the declarations won't be treated as augmentations — they'll replace existing types.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Typed Environment Variables</strong>
+      <p>Create an <code>env.d.ts</code> that augments <code>ProcessEnv</code> with your actual env vars. Combined with Zod validation at startup (see topic 03.08), this gives you compile-time and runtime safety for configuration.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     LEVEL 03 — ADVANCED
+     ═══════════════════════════════════════════════════════════ -->
+<div id="level-03" class="level-header advanced">
+  <span class="level-badge advanced">Level 03</span>
+  <h2>Advanced — Type Wizardry</h2>
+  <p>Weeks 11–18: Advanced generics, recursive types, type-level programming, branded types, design patterns &amp; more</p>
+  <button class="expand-all" data-level="03">Expand All ▼</button>
+</div>
+
+<!-- 03.01 -->
+<div class="topic" id="t-03-01">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.01</span>
+    <span class="topic-title">Advanced Generics</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Multiple Type Parameters</h4>
+<pre class="code"><code>function zip&lt;A, B&gt;(listA: A[], listB: B[]): [A, B][] {
+  const length = Math.min(listA.length, listB.length);
+  const result: [A, B][] = [];
+  for (let i = 0; i &lt; length; i++) {
+    result.push([listA[i], listB[i]]);
+  }
+  return result;
+}
+
+const zipped = zip([1, 2, 3], ["a", "b", "c"]);
+// type: [number, string][]</code></pre>
+
+    <h4>Variadic Tuple Types</h4>
+<pre class="code"><code>type Concat&lt;A extends unknown[], B extends unknown[]&gt; = [...A, ...B];
+type Result = Concat&lt;[1, 2], [3, 4]&gt;; // [1, 2, 3, 4]
+
+function prepend&lt;First, Rest extends unknown[]&gt;(
+  first: First, ...rest: Rest
+): [First, ...Rest] {
+  return [first, ...rest];
+}
+
+const result = prepend("hello", 1, true);
+// type: [string, number, boolean]</code></pre>
+
+    <h4>Generic Factories</h4>
+<pre class="code"><code>function createInstance&lt;T&gt;(
+  ctor: new (...args: any[]) =&gt; T,
+  ...args: any[]
+): T {
+  return new ctor(...args);
+}
+
+class User {
+  constructor(public name: string, public age: number) {}
+}
+
+const user = createInstance(User, "Alice", 30); // type: User</code></pre>
+
+    <h4>Higher-Kinded Type Workaround</h4>
+<pre class="code"><code>interface TypeFn { type: unknown; }
+
+interface ArrayFn extends TypeFn {
+  type: this extends { arg: infer T } ? T[] : never;
+}
+
+interface PromiseFn extends TypeFn {
+  type: this extends { arg: infer T } ? Promise&lt;T&gt; : never;
+}
+
+type Apply&lt;F extends TypeFn, A&gt; = (F &amp; { arg: A })["type"];
+
+type StringArray = Apply&lt;ArrayFn, string&gt;;     // string[]
+type NumberPromise = Apply&lt;PromiseFn, number&gt;;  // Promise&lt;number&gt;</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Excessive Generic Parameters</strong>
+      <p>If a function has more than 3-4 type parameters, the types become unreadable. Refactor into smaller, composable functions. Complex generics hurt code readability more than they help type safety.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Variadic Tuples for Middleware</strong>
+      <p>Express and tRPC use variadic tuple types to compose middleware chains where each middleware can add typed properties to the context object, building up a final type from the composition.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.02 -->
+<div class="topic" id="t-03-02">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.02</span>
+    <span class="topic-title">Recursive Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Types that <strong>reference themselves</strong> to describe nested or tree-like data.</p>
+
+    <h4>JSON Value Type</h4>
+<pre class="code"><code>type JsonValue =
+  | string
+  | number
+  | boolean
+  | null
+  | JsonValue[]
+  | { [key: string]: JsonValue };
+
+const data: JsonValue = {
+  name: "Alice",
+  hobbies: ["reading", "coding"],
+  address: { city: "NYC", zip: null },
+};</code></pre>
+
+    <h4>DeepPartial</h4>
+<pre class="code"><code>type DeepPartial&lt;T&gt; = T extends object
+  ? { [K in keyof T]?: DeepPartial&lt;T[K]&gt; }
+  : T;
+
+interface Config {
+  database: { host: string; port: number;
+    credentials: { username: string; password: string; };
+  };
+}
+
+// Every nested property is optional
+const partial: DeepPartial&lt;Config&gt; = {
+  database: { credentials: { username: "admin" } },
+};</code></pre>
+
+    <h4>DeepReadonly</h4>
+<pre class="code"><code>type DeepReadonly&lt;T&gt; = T extends (infer U)[]
+  ? ReadonlyArray&lt;DeepReadonly&lt;U&gt;&gt;
+  : T extends object
+    ? { readonly [K in keyof T]: DeepReadonly&lt;T[K]&gt; }
+    : T;</code></pre>
+
+    <h4>Tree Structures</h4>
+<pre class="code"><code>interface TreeNode&lt;T&gt; {
+  value: T;
+  children: TreeNode&lt;T&gt;[];
+}
+
+const fileSystem: TreeNode&lt;string&gt; = {
+  value: "root",
+  children: [
+    { value: "src", children: [
+      { value: "index.ts", children: [] },
+      { value: "utils.ts", children: [] },
+    ]},
+    { value: "package.json", children: [] },
+  ],
+};</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Recursion Depth Limits</strong>
+      <p>TypeScript has a recursion depth limit (~50 levels). Deeply nested recursive types can hit this and produce cryptic errors. Use tail-recursive patterns with accumulator types to stay within limits.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: DeepPartial for Config Merging</strong>
+      <p>Libraries like <code>lodash.merge</code> produce deeply partial results. Typing config overrides as <code>DeepPartial&lt;Config&gt;</code> is essential for type-safe configuration systems.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.03 -->
+<div class="topic" id="t-03-03">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.03</span>
+    <span class="topic-title">Type-Level Programming</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Using the type system as a <strong>computation engine</strong> — performing logic entirely at compile time.</p>
+
+    <h4>Type-Level Boolean Logic</h4>
+<pre class="code"><code>type If&lt;Cond extends boolean, Then, Else&gt; = Cond extends true ? Then : Else;
+type A = If&lt;true, "yes", "no"&gt;;  // "yes"
+type B = If&lt;false, "yes", "no"&gt;; // "no"
+
+type And&lt;A extends boolean, B extends boolean&gt; = A extends true
+  ? B extends true ? true : false
+  : false;</code></pre>
+
+    <h4>Type-Level Arithmetic (Tuple Length)</h4>
+<pre class="code"><code>type BuildTuple&lt;N extends number, T extends unknown[] = []&gt; =
+  T["length"] extends N ? T : BuildTuple&lt;N, [...T, unknown]&gt;;
+
+type Add&lt;A extends number, B extends number&gt; =
+  [...BuildTuple&lt;A&gt;, ...BuildTuple&lt;B&gt;]["length"];
+
+type Sum = Add&lt;3, 4&gt;; // 7</code></pre>
+
+    <h4>Type-Level String Manipulation</h4>
+<pre class="code"><code>type Split&lt;S extends string&gt; =
+  S extends `${infer Head}${infer Tail}` ? [Head, ...Split&lt;Tail&gt;] : [];
+type Chars = Split&lt;"hello"&gt;;
+// ["h", "e", "l", "l", "o"]
+
+type Length&lt;S extends string&gt; = Split&lt;S&gt;["length"];
+type Len = Length&lt;"TypeScript"&gt;; // 10
+
+type Replace&lt;
+  S extends string,
+  From extends string,
+  To extends string
+&gt; =
+  S extends `${infer Before}${From}${infer After}`
+    ? `${Before}${To}${After}`
+    : S;
+type Replaced = Replace&lt;"hello world", "world", "TS"&gt;;
+// "hello TS"</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Type Complexity Budget</strong>
+      <p>Extremely complex type computations slow down the IDE and compiler. If hovering over a type takes seconds, simplify. TypeScript is not meant for Turing-complete computations — keep type-level code practical.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Type Challenges</strong>
+      <p>Practice type-level programming on <a href="https://github.com/type-challenges/type-challenges" target="_blank" rel="noopener" style="color:var(--ts-light)">github.com/type-challenges</a>. Understanding these concepts helps you read complex library types (like Prisma, Zod, and tRPC internally).</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.04 -->
+<div class="topic" id="t-03-04">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.04</span>
+    <span class="topic-title">Branded &amp; Nominal Types</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>TypeScript uses <strong>structural typing</strong> — two types are compatible if their shape matches. Branded types add <strong>phantom labels</strong> to prevent accidental mixing.</p>
+
+    <h4>The Problem</h4>
+<pre class="code"><code>type UserId = string;
+type PostId = string;
+
+function getUser(id: UserId) { /* ... */ }
+const postId: PostId = "post-123";
+getUser(postId);
+// ✅ No error — but this is a BUG!</code></pre>
+
+    <h4>The Solution: Branded Types</h4>
+<pre class="code"><code>type Brand&lt;T, B extends string&gt; = T &amp; { readonly __brand: B };
+
+type UserId = Brand&lt;string, "UserId"&gt;;
+type PostId = Brand&lt;string, "PostId"&gt;;
+type Email  = Brand&lt;string, "Email"&gt;;
+type Dollars = Brand&lt;number, "Dollars"&gt;;
+
+function createUserId(id: string): UserId {
+  if (!id.startsWith("user-")) throw new Error("Invalid UserId");
+  return id as UserId;
+}
+
+function getUser(id: UserId) { /* ... */ }
+
+const userId = createUserId("user-123");
+const postId = "post-456" as PostId;
+
+getUser(userId); // ✅
+// getUser(postId); // ❌ PostId not assignable to UserId
+
+// Branded numbers prevent mixing currencies
+type Euros = Brand&lt;number, "Euros"&gt;;
+function addDollars(a: Dollars, b: Dollars): Dollars {
+  return (a + b) as Dollars;
+}
+const fiveBucks = 5 as Dollars;
+const tenEuros = 10 as Euros;
+// addDollars(fiveBucks, tenEuros);
+// ❌ Can't mix currencies!</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Brands Are Phantom</strong>
+      <p>The <code>__brand</code> property doesn't exist at runtime — it's purely a compile-time marker. Don't try to access it. The <code>as</code> cast is needed to create branded values because the phantom property can't be assigned normally.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: UUID, Money &amp; Entity IDs</strong>
+      <p>Branded types are essential in domains with many string/number IDs. E-commerce systems brand <code>OrderId</code>, <code>ProductId</code>, <code>CustomerId</code> to prevent mixing. Financial apps brand currency amounts to prevent <code>USD + EUR</code> bugs.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.05 -->
+<div class="topic" id="t-03-05">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.05</span>
+    <span class="topic-title">Variance &amp; Covariance</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Variance describes how <strong>subtype relationships</strong> between type parameters relate to the containing types.</p>
+
+    <h4>Covariance (Output Position)</h4>
+<pre class="code"><code>class Animal { name: string = ""; }
+class Dog extends Animal { breed: string = ""; }
+
+// If Dog extends Animal,
+// then Array&lt;Dog&gt; extends Array&lt;Animal&gt;
+const dogs: Dog[] = [{ name: "Rex", breed: "Lab" }];
+const animals: readonly Animal[] = dogs; // ✅ Safe</code></pre>
+
+    <h4>Contravariance (Input Position)</h4>
+<pre class="code"><code>type AnimalHandler = (animal: Animal) =&gt; void;
+type DogHandler = (dog: Dog) =&gt; void;
+
+const handleAnimal: AnimalHandler = (a) =&gt; console.log(a.name);
+const dogFn: DogHandler = handleAnimal;
+// ✅ AnimalHandler works for Dogs</code></pre>
+
+    <h4>TypeScript's <code>in</code> and <code>out</code> Annotations (TS 4.7+)</h4>
+<pre class="code"><code>interface Producer&lt;out T&gt; {
+  produce(): T;
+}
+// Covariant
+
+interface Consumer&lt;in T&gt; {
+  consume(value: T): void;
+}
+// Contravariant
+
+interface ReadWrite&lt;in out T&gt; {
+  get(): T;
+  set(value: T): void;
+}
+// Invariant</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Arrays Are Unsoundly Covariant</strong>
+      <p>TypeScript treats arrays as covariant for both reading and writing. <code>const animals: Animal[] = dogs</code> compiles, but <code>animals.push(new Cat())</code> would add a Cat to a Dog array! Use <code>readonly</code> arrays for safe covariance.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: strictFunctionTypes</strong>
+      <p>Enabled by <code>"strict": true</code>, this checks function parameters contravariantly. Without it, <code>(dog: Dog) =&gt; void</code> is assignable to <code>(animal: Animal) =&gt; void</code> — which is unsound. Always keep this enabled.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.06 -->
+<div class="topic" id="t-03-06">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.06</span>
+    <span class="topic-title">Module Augmentation &amp; Merging</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Augmenting Express</h4>
+<pre class="code"><code>// types/express.d.ts
+import "express-serve-static-core";
+
+declare module "express-serve-static-core" {
+  interface Request {
+    user?: { id: string; role: "admin" | "user" };
+    requestId: string;
+  }
+}
+// Now req.user and req.requestId are typed in all handlers</code></pre>
+
+    <h4>Typed Environment Variables</h4>
+<pre class="code"><code>// env.d.ts
+declare global {
+  namespace NodeJS {
+    interface ProcessEnv {
+      DATABASE_URL: string;
+      JWT_SECRET: string;
+      NODE_ENV: "development" | "production" | "test";
+    }
+  }
+}
+export {};
+// process.env.DATABASE_URL is now `string` (not string | undefined)</code></pre>
+
+    <h4>Global Array Augmentation</h4>
+<pre class="code"><code>declare global {
+  interface Array&lt;T&gt; {
+    last(): T | undefined;
+  }
+}
+
+Array.prototype.last = function () {
+  return this[this.length - 1];
+};
+
+[1, 2, 3].last(); // ✅ returns 3, typed as number | undefined
+export {};</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Global Augmentation Pollution</strong>
+      <p>Adding methods to built-in prototypes (<code>Array.prototype</code>) affects all code in the project. This can conflict with other libraries and makes code harder to test. Prefer standalone utility functions.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Express Middleware Typing</strong>
+      <p>Every Express project should have a <code>types/</code> folder that augments <code>Request</code> with auth user, request ID, and other middleware-added properties. This gives full type safety in route handlers.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.07 -->
+<div class="topic" id="t-03-07">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.07</span>
+    <span class="topic-title">Design Patterns in TypeScript</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Builder Pattern</h4>
+<pre class="code"><code>class QueryBuilder&lt;T extends Record&lt;string, unknown&gt;&gt; {
+  private conditions: string[] = [];
+  private selectedFields: (keyof T)[] = [];
+  private limitValue?: number;
+
+  select(...fields: (keyof T)[]): this {
+    this.selectedFields = fields;
+    return this;
+  }
+
+  where(field: keyof T, value: T[keyof T]): this {
+    this.conditions.push(`${String(field)} = ${value}`);
+    return this;
+  }
+
+  limit(n: number): this { this.limitValue = n; return this; }
+
+  build(): string {
+    const fields = this.selectedFields.length
+      ? this.selectedFields.join(", ") : "*";
+    let query = `SELECT ${fields} FROM table`;
+    if (this.conditions.length) {
+      query += ` WHERE ${this.conditions.join(" AND ")}`;
+    }
+    if (this.limitValue) query += ` LIMIT ${this.limitValue}`;
+    return query;
+  }
+}
+
+interface User { name: string; age: number; email: string }
+const query = new QueryBuilder&lt;User&gt;()
+  .select("name", "email").where("age", 25).limit(10).build();</code></pre>
+
+    <h4>Repository Pattern</h4>
+<pre class="code"><code>interface Repository&lt;T extends { id: string }&gt; {
+  findById(id: string): Promise&lt;T | null&gt;;
+  findAll(): Promise&lt;T[]&gt;;
+  create(entity: Omit&lt;T, "id"&gt;): Promise&lt;T&gt;;
+  update(id: string, entity: Partial&lt;T&gt;): Promise&lt;T&gt;;
+  delete(id: string): Promise&lt;boolean&gt;;
+}</code></pre>
+
+    <h4>Observer Pattern (Typed Event Emitter)</h4>
+<pre class="code"><code>type Listener&lt;T&gt; = (data: T) =&gt; void;
+
+class EventEmitter&lt;Events extends Record&lt;string, unknown&gt;&gt; {
+  private listeners = new Map&lt;
+    keyof Events,
+    Set&lt;Listener&lt;any&gt;&gt;
+  &gt;();
+
+  on&lt;K extends keyof Events&gt;(
+    event: K,
+    listener: Listener&lt;Events[K]&gt;
+  ): void {
+    if (!this.listeners.has(event)) this.listeners.set(event, new Set());
+    this.listeners.get(event)!.add(listener);
+  }
+
+  emit&lt;K extends keyof Events&gt;(event: K, data: Events[K]): void {
+    this.listeners.get(event)?.forEach(fn =&gt; fn(data));
+  }
+}
+
+interface AppEvents {
+  "user:login": { userId: string; timestamp: Date };
+  "error": { code: number; message: string };
+}
+
+const emitter = new EventEmitter&lt;AppEvents&gt;();
+emitter.on("user:login", (data) =&gt; {
+  console.log(data.userId);    // ✅ typed as string
+  console.log(data.timestamp); // ✅ typed as Date
+});</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Builder Return Type</strong>
+      <p>Always return <code>this</code> (not the class name) from builder methods. This ensures subclasses maintain their type through the chain. <code>select(): this</code> is correct, <code>select(): QueryBuilder</code> breaks subclass chaining.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Strategy Pattern for Validation</strong>
+      <p>Swap validation strategies at runtime: <code>interface Validator&lt;T&gt; { validate(data: T): Result }</code>. Create <code>StrictValidator</code>, <code>LenientValidator</code>, <code>DraftValidator</code> — inject the right one based on context.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.08 -->
+<div class="topic" id="t-03-08">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.08</span>
+    <span class="topic-title">Zod &amp; Runtime Validation</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Zod bridges the gap between <strong>compile-time types and runtime validation</strong>.</p>
+
+    <h4>Basic Schemas</h4>
+<pre class="code"><code>import { z } from "zod";
+
+const UserSchema = z.object({
+  name: z.string().min(1),
+  email: z.string().email(),
+  age: z.number().int().min(0).max(150),
+  role: z.enum(["admin", "user", "moderator"]),
+  bio: z.string().optional(),
+});
+
+// Infer TypeScript type FROM the schema
+type User = z.infer&lt;typeof UserSchema&gt;;
+// { name: string; email: string; age: number;
+//   role: "admin" | "user" | "moderator"; bio?: string }</code></pre>
+
+    <h4>Parsing and Validation</h4>
+<pre class="code"><code>// .parse() — throws on invalid data
+const user = UserSchema.parse(someData); // typed as User
+
+// .safeParse() — never throws, returns a result object
+const result = UserSchema.safeParse(someData);
+if (result.success) {
+  console.log(result.data.name); // ✅ typed as User
+} else {
+  console.log(result.error.issues); // Validation errors
+}</code></pre>
+
+    <h4>Validating Environment Variables</h4>
+<pre class="code"><code>const EnvSchema = z.object({
+  DATABASE_URL: z.string().url(),
+  PORT: z.string().transform(Number).pipe(z.number().int().positive()),
+  NODE_ENV: z.enum(["development", "production", "test"]),
+  API_KEY: z.string().min(32),
+});
+
+// Parse once at startup — crash early if config is wrong
+const env = EnvSchema.parse(process.env);
+env.PORT;     // number (transformed from string)
+env.NODE_ENV; // "development" | "production" | "test"</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Zod Schemas Are Runtime Code</strong>
+      <p>Unlike pure TypeScript types, Zod schemas add to your bundle size (~13KB minified). In frontend apps, consider using Zod only on the server and deriving types with <code>z.infer</code> for the client.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Single Source of Truth</strong>
+      <p>Define Zod schemas once, derive both TypeScript types and validation from them. Use in API routes (<code>safeParse(req.body)</code>), forms (Zod + React Hook Form), and env validation. One schema = types + validation.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.09 -->
+<div class="topic" id="t-03-09">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.09</span>
+    <span class="topic-title">TypeScript + React Deep Dive</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Component Props</h4>
+<pre class="code"><code>interface ButtonProps {
+  variant: "primary" | "secondary" | "danger";
+  size?: "sm" | "md" | "lg";
+  children: React.ReactNode;
+  onClick?: (event: React.MouseEvent&lt;HTMLButtonElement&gt;) =&gt; void;
+  disabled?: boolean;
+}
+
+function Button({
+  variant,
+  size = "md",
+  children,
+  onClick,
+  disabled,
+}: ButtonProps) {
+  return (
+    &lt;button className={`btn btn-${variant} btn-${size}`}
+      onClick={onClick} disabled={disabled}&gt;
+      {children}
+    &lt;/button&gt;
+  );
+}</code></pre>
+
+    <h4>Custom Hooks with Generics</h4>
+<pre class="code"><code>function useLocalStorage&lt;T&gt;(key: string, initialValue: T) {
+  const [storedValue, setStoredValue] = React.useState&lt;T&gt;(() =&gt; {
+    try {
+      const item = window.localStorage.getItem(key);
+      return item ? (JSON.parse(item) as T) : initialValue;
+    } catch { return initialValue; }
+  });
+
+  const setValue = (value: T | ((prev: T) =&gt; T)) =&gt; {
+    const valueToStore = value instanceof Function
+      ? value(storedValue)
+      : value;
+    setStoredValue(valueToStore);
+    window.localStorage.setItem(key, JSON.stringify(valueToStore));
+  };
+
+  return [storedValue, setValue] as const;
+}
+
+const [theme, setTheme] = useLocalStorage("theme", "dark");</code></pre>
+
+    <h4>Discriminated Union Props</h4>
+<pre class="code"><code>type AlertProps =
+  | { type: "success"; message: string }
+  | {
+      type: "error";
+      message: string;
+      retryable: boolean;
+      onRetry: () =&gt; void;
+    }
+  | { type: "loading" };
+
+function Alert(props: AlertProps) {
+  switch (props.type) {
+    case "success":
+      return &lt;div className="success"&gt;
+        {props.message}
+      &lt;/div&gt;;
+    case "error": return (
+      &lt;div className="error"&gt;
+        {props.message}
+        {props.retryable &amp;&amp; (
+          &lt;button onClick={props.onRetry}&gt;
+            Retry
+          &lt;/button&gt;
+        )}
+      &lt;/div&gt;
+    );
+    case "loading":
+      return &lt;div className="loading"&gt;
+        Loading...
+      &lt;/div&gt;;
+  }
+}</code></pre>
+
+    <h4>Context Typing</h4>
+<pre class="code"><code>interface AuthContext {
+  user: { id: string; name: string } | null;
+  login: (email: string, password: string) =&gt; Promise&lt;void&gt;;
+  logout: () =&gt; void;
+}
+
+const AuthContext = React.createContext&lt;AuthContext | null&gt;(null);
+
+function useAuth(): AuthContext {
+  const ctx = React.useContext(AuthContext);
+  if (!ctx) throw new Error("useAuth must be used within AuthProvider");
+  return ctx;
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: React.FC Is Deprecated</strong>
+      <p>Don't use <code>React.FC</code> or <code>React.FunctionComponent</code>. It adds implicit <code>children</code> prop and has other issues. Just type props directly: <code>function Button(props: ButtonProps)</code>.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: as const for Hook Returns</strong>
+      <p>Custom hooks that return tuples should use <code>as const</code>: <code>return [value, setValue] as const</code>. Without it, TypeScript infers <code>(T | SetterFn)[]</code> instead of the precise <code>[T, SetterFn]</code> tuple type.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.10 -->
+<div class="topic" id="t-03-10">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.10</span>
+    <span class="topic-title">Testing Typed Code</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Type-Safe Mocking with Jest</h4>
+<pre class="code"><code>interface UserService {
+  getUser(id: string): Promise&lt;{ name: string }&gt;;
+  createUser(name: string): Promise&lt;{ id: string; name: string }&gt;;
+}
+
+const mockUserService: jest.Mocked&lt;UserService&gt; = {
+  getUser: jest.fn(),
+  createUser: jest.fn(),
+};
+
+mockUserService.getUser.mockResolvedValue({ name: "Alice" });
+
+test("should get user", async () =&gt; {
+  const user = await mockUserService.getUser("123");
+  expect(user.name).toBe("Alice");
+  expect(mockUserService.getUser).toHaveBeenCalledWith("123");
+});</code></pre>
+
+    <h4>Testing Types with expectTypeOf (Vitest)</h4>
+<pre class="code"><code>import { expectTypeOf } from "vitest";
+
+function add(a: number, b: number): number { return a + b; }
+
+test("add returns a number", () =&gt; {
+  expectTypeOf(add).toBeFunction();
+  expectTypeOf(add).parameter(0).toBeNumber();
+  expectTypeOf(add).returns.toBeNumber();
+});</code></pre>
+
+    <h4>Asserting Compile Errors</h4>
+<pre class="code"><code>// @ts-expect-error — passing string to number parameter
+add("hello", "world");
+
+// If this ever becomes valid, TS flags @ts-expect-error as unnecessary</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: jest.Mocked Doesn't Validate Implementation</strong>
+      <p><code>jest.Mocked&lt;T&gt;</code> gives you typed mock functions but doesn't enforce that mock return values match the actual implementation's behavior. You can <code>mockResolvedValue</code> with wrong data shapes if you're not careful.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Type Tests in CI</strong>
+      <p>Add <code>tsc --noEmit</code> as a CI step to catch type errors. Use <code>@ts-expect-error</code> in test files to assert that invalid code fails. This is how library authors ensure their public API types are correct across releases.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.11 -->
+<div class="topic" id="t-03-11">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.11</span>
+    <span class="topic-title">Compiler API Basics</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>The TypeScript Compiler API lets you <strong>programmatically analyze and manipulate TypeScript code</strong>.</p>
+
+    <h4>Reading Type Information</h4>
+<pre class="code"><code>import * as ts from "typescript";
+
+const program = ts.createProgram(["src/index.ts"], {
+  target: ts.ScriptTarget.ES2022, strict: true,
+});
+const checker = program.getTypeChecker();
+
+for (const sourceFile of program.getSourceFiles()) {
+  if (sourceFile.isDeclarationFile) continue;
+  ts.forEachChild(sourceFile, (node) =&gt; {
+    if (ts.isFunctionDeclaration(node) &amp;&amp; node.name) {
+      const symbol = checker.getSymbolAtLocation(node.name);
+      if (symbol) {
+        const type = checker.getTypeOfSymbolAtLocation(symbol, node);
+        console.log(`${symbol.getName()}: ${checker.typeToString(type)}`);
+      }
+    }
+  });
+}</code></pre>
+
+    <h4>Traversing the AST</h4>
+<pre class="code"><code>function visit(node: ts.Node, depth: number = 0) {
+  const indent = "  ".repeat(depth);
+  console.log(`${indent}${ts.SyntaxKind[node.kind]}`);
+  ts.forEachChild(node, (child) =&gt; visit(child, depth + 1));
+}
+// Output: SourceFile → FunctionDeclaration → Identifier → ...</code></pre>
+
+    <h4>Finding All <code>any</code> Types</h4>
+<pre class="code"><code>function findAnyTypes(program: ts.Program): string[] {
+  const checker = program.getTypeChecker();
+  const results: string[] = [];
+
+  for (const sourceFile of program.getSourceFiles()) {
+    if (sourceFile.isDeclarationFile) continue;
+    function visit(node: ts.Node) {
+      if (ts.isVariableDeclaration(node) &amp;&amp; node.type) {
+        const type = checker.getTypeAtLocation(node);
+        if (type.flags &amp; ts.TypeFlags.Any) {
+          const { line } =
+            sourceFile.getLineAndCharacterOfPosition(
+              node.getStart()
+            );
+          results.push(`${sourceFile.fileName}:${line + 1} — 'any' found`);
+        }
+      }
+      ts.forEachChild(node, visit);
+    }
+    visit(sourceFile);
+  }
+  return results;
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Compiler API Is Unstable</strong>
+      <p>The TypeScript Compiler API is not covered by semver. Breaking changes can happen in minor versions. Pin your <code>typescript</code> version and test thoroughly when upgrading.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Custom Linting &amp; Code Generation</strong>
+      <p>Teams use the Compiler API to build custom codemods (automated refactoring), generate API documentation from types, and create type-aware ESLint rules that go beyond what standard rules can check.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 03.12 -->
+<div class="topic" id="t-03-12">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">03.12</span>
+    <span class="topic-title">Performance &amp; Strict Configs</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Essential Strict Options</h4>
+<pre class="code"><code>{
+  "compilerOptions": {
+    // "strict": true enables ALL of these:
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    // EXTRA strict options (not in "strict"):
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noPropertyAccessFromIndexSignature": true
+  }
+}</code></pre>
+
+    <h4><code>noUncheckedIndexedAccess</code> — Critical Safety</h4>
+<pre class="code"><code>const arr = [1, 2, 3];
+
+// WITHOUT noUncheckedIndexedAccess:
+const val = arr[10];
+// type: number (LIES — it's undefined at runtime)
+
+// WITH noUncheckedIndexedAccess:
+const val2 = arr[10];
+// type: number | undefined (TRUTH)
+if (val2 !== undefined) {
+  console.log(val2 * 2); // Safe
+}</code></pre>
+
+    <h4>Project References — Faster Compilation</h4>
+<pre class="code"><code>// tsconfig.json (root)
+{
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/api" },
+    { "path": "./packages/web" }
+  ]
+}
+
+// packages/shared/tsconfig.json
+{
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "outDir": "./dist"
+  }
+}
+
+// Build with project references (only rebuilds changed packages):
+// tsc --build</code></pre>
+
+    <h4>Performance Tips</h4>
+<pre class="code"><code>{
+  "compilerOptions": {
+    "incremental": true,  // Cache .tsbuildinfo
+    "skipLibCheck": true,  // Skip .d.ts checking
+    "tsBuildInfoFile": "./.tsbuildinfo"
+  },
+  "exclude": [
+    "node_modules", "dist", "**/*.test.ts"
+  ]
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: exactOptionalPropertyTypes Breaks Libraries</strong>
+      <p>This flag distinguishes <code>{ x?: number }</code> (missing) from <code>{ x: undefined }</code> (present but undefined). Many libraries don't expect this distinction and will produce type errors. Enable cautiously.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Gradual Strict Adoption</strong>
+      <p>Enable <code>"strict": true</code> + <code>"noUncheckedIndexedAccess": true</code> in all new projects. For legacy codebases, enable one flag at a time and fix errors before moving to the next. <code>noUncheckedIndexedAccess</code> alone catches many real bugs.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     LEVEL 04 — PRO
+     ═══════════════════════════════════════════════════════════ -->
+<div id="level-04" class="level-header pro">
+  <span class="level-badge pro">Level 04</span>
+  <h2>Pro — Production Mastery</h2>
+  <p>Weeks 19–26: Custom tooling, monorepos, state machines, DDD, functional patterns &amp; library publishing</p>
+  <button class="expand-all" data-level="04">Expand All ▼</button>
+</div>
+
+<!-- 04.01 -->
+<div class="topic" id="t-04-01">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.01</span>
+    <span class="topic-title">Custom ESLint Rules</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Writing a TypeScript-Aware Rule</h4>
+<pre class="code"><code>import { ESLintUtils, TSESTree } from "@typescript-eslint/utils";
+
+const createRule = ESLintUtils.RuleCreator(
+  (name) =&gt; `https://example.com/rules/${name}`
+);
+
+export const noAnyReturn = createRule({
+  name: "no-any-return",
+  meta: {
+    type: "problem",
+    docs: { description: "Disallow functions that return `any`" },
+    messages: { noAnyReturn: "Function must not return `any`." },
+    schema: [],
+  },
+  defaultOptions: [],
+  create(context) {
+    const parserServices = ESLintUtils.getParserServices(context);
+    const checker = parserServices.program.getTypeChecker();
+
+    return {
+      "FunctionDeclaration, ArrowFunctionExpression"(
+        node: TSESTree.FunctionDeclaration | TSESTree.ArrowFunctionExpression
+      ) {
+        const tsNode = parserServices.esTreeNodeToTSNodeMap.get(node);
+        const signature = checker.getSignatureFromDeclaration(tsNode as any);
+        if (!signature) return;
+        const returnType = checker.getReturnTypeOfSignature(signature);
+        if (returnType.flags &amp; 1 /* TypeFlags.Any */) {
+          context.report({ node, messageId: "noAnyReturn" });
+        }
+      },
+    };
+  },
+});</code></pre>
+
+    <h4>Testing Custom Rules</h4>
+<pre class="code"><code>import { RuleTester } from "@typescript-eslint/rule-tester";
+import { noAnyReturn } from "./no-any-return";
+
+const tester = new RuleTester({
+  parser: "@typescript-eslint/parser",
+  parserOptions: { project: "./tsconfig.json" },
+});
+
+tester.run("no-any-return", noAnyReturn, {
+  valid: [
+    `function add(a: number, b: number): number { return a + b; }`,
+  ],
+  invalid: [
+    { code: `function bad(): any { return "oops"; }`,
+      errors: [{ messageId: "noAnyReturn" }] },
+  ],
+});</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Type-Aware Rules Are Slow</strong>
+      <p>Rules that use <code>getParserServices</code> require a full TypeScript program, making them 10-100x slower than syntax-only rules. Use <code>EXPERIMENTAL_useProjectService</code> in flat config for better performance.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Domain-Specific Rules</strong>
+      <p>Teams create custom rules for domain logic: "API handlers must return Result types", "Repository methods must be async", "Event names must match a pattern". These encode team conventions as automated checks.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.02 -->
+<div class="topic" id="t-04-02">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.02</span>
+    <span class="topic-title">Custom Transformers (ts-patch)</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <p>Custom transformers let you <strong>modify the AST during compilation</strong> — enabling compile-time code generation.</p>
+
+    <h4>Example: Auto-Inject Function Name</h4>
+<pre class="code"><code>import * as ts from "typescript";
+
+const functionNameTransformer:
+  ts.TransformerFactory&lt;ts.SourceFile&gt; =
+(context) =&gt; {
+  return (sourceFile) =&gt; {
+    function visitor(node: ts.Node): ts.Node {
+      if (
+        ts.isIdentifier(node) &amp;&amp;
+        node.text === "__FUNCTION_NAME__"
+      ) {
+        let parent = node.parent;
+        while (parent) {
+          if (ts.isFunctionDeclaration(parent) &amp;&amp; parent.name) {
+            return ts.factory.createStringLiteral(parent.name.text);
+          }
+          parent = parent.parent;
+        }
+        return ts.factory.createStringLiteral("anonymous");
+      }
+      return ts.visitEachChild(node, visitor, context);
+    }
+    return ts.visitNode(sourceFile, visitor) as ts.SourceFile;
+  };
+};</code></pre>
+
+    <h4>Using ts-patch</h4>
+<pre class="code"><code>// tsconfig.json
+{
+  "compilerOptions": {
+    "plugins": [{ "transform": "./transforms/function-name.ts" }]
+  }
+}
+
+// Install and patch:
+// npm install -D ts-patch
+// npx ts-patch install
+// npx tsc  ← will run your transformers</code></pre>
+
+    <p>Input: <code>console.log(__FUNCTION_NAME__)</code> inside <code>function greet()</code></p>
+    <p>Output: <code>console.log("greet")</code></p>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Transformers Don't Affect Type Checking</strong>
+      <p>Custom transformers run <em>after</em> type checking. You can't use them to add new types or fix type errors. They only modify the emitted JavaScript output.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Compile-Time Optimizations</strong>
+      <p>Transformers power libraries like <code>ts-auto-guard</code> (auto-generate type guards), <code>typescript-transform-paths</code> (resolve path aliases), and <code>typia</code> (compile-time validation). They generate runtime code from type information.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.03 -->
+<div class="topic" id="t-04-03">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.03</span>
+    <span class="topic-title">Monorepo Architecture</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Project References Setup</h4>
+<pre class="code"><code>my-monorepo/
+├── packages/
+│   ├── shared/          ← Common types, utilities
+│   ├── api/             ← Backend
+│   └── web/             ← Frontend
+├── tsconfig.base.json   ← Shared compiler options
+└── turbo.json           ← Turborepo config</code></pre>
+
+<pre class="code"><code>// tsconfig.base.json
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "module": "NodeNext",
+    "declaration": true,
+    "declarationMap": true,
+    "composite": true
+  }
+}
+
+// packages/api/tsconfig.json
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "outDir": "./dist", "rootDir": "./src" },
+  "references": [{ "path": "../shared" }],
+  "include": ["src"]
+}</code></pre>
+
+    <h4>Turborepo Configuration</h4>
+<pre class="code"><code>// turbo.json
+{
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"], // Build deps first
+      "outputs": ["dist/**"]
+    },
+    "typecheck": { "dependsOn": ["^build"] },
+    "test": { "dependsOn": ["build"] }
+  }
+}</code></pre>
+
+    <h4>Path Aliases Across Packages</h4>
+<pre class="code"><code>// packages/api/tsconfig.json
+{
+  "compilerOptions": {
+    "paths": { "@shared/*": ["../shared/src/*"] }
+  }
+}
+
+// Clean imports:
+import { User, validate } from "@shared/types";</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: composite + declaration Required</strong>
+      <p>Project references need <code>"composite": true</code> and <code>"declaration": true</code> in each package's tsconfig. Without both, <code>tsc --build</code> will fail with unhelpful errors.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Turborepo + pnpm Workspaces</strong>
+      <p>The winning combo: <code>pnpm workspaces</code> for dependency management + <code>Turborepo</code> for build orchestration + TypeScript project references for type checking. This powers monorepos at Vercel, Shopify, and many large teams.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.04 -->
+<div class="topic" id="t-04-04">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.04</span>
+    <span class="topic-title">Type-Safe State Machines</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>XState with TypeScript</h4>
+<pre class="code"><code>import { createMachine, assign } from "xstate";
+
+interface OrderContext {
+  orderId: string;
+  items: string[];
+  total: number;
+  error?: string;
+}
+
+type OrderEvent =
+  | { type: "SUBMIT" }
+  | { type: "PAYMENT_SUCCESS"; transactionId: string }
+  | { type: "PAYMENT_FAILURE"; error: string }
+  | { type: "SHIP" }
+  | { type: "DELIVER" }
+  | { type: "CANCEL" };
+
+const orderMachine = createMachine({
+  id: "order",
+  initial: "draft",
+  schema: {
+    context: {} as OrderContext,
+    events: {} as OrderEvent,
+  },
+  context: { orderId: "", items: [], total: 0 },
+  states: {
+    draft: { on: { SUBMIT: "pendingPayment", CANCEL: "cancelled" } },
+    pendingPayment: {
+      on: {
+        PAYMENT_SUCCESS: { target: "paid" },
+        PAYMENT_FAILURE: {
+          target: "paymentFailed",
+          actions: assign({ error: (_, event) =&gt; event.error }),
+        },
+      },
+    },
+    paid: { on: { SHIP: "shipped" } },
+    shipped: { on: { DELIVER: "delivered" } },
+    delivered: { type: "final" },
+    paymentFailed: { on: { SUBMIT: "pendingPayment" } },
+    cancelled: { type: "final" },
+  },
+});</code></pre>
+
+    <p>The machine ensures you <strong>can't transition to invalid states</strong> — e.g., you can't "SHIP" an order that hasn't been "PAID".</p>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: XState v5 Changed the Typing API</strong>
+      <p>XState v4 uses <code>schema</code> for typings; XState v5 uses <code>types</code> property and has a completely different type API. Check which version your project uses before following examples.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Checkout Flows &amp; Wizards</strong>
+      <p>Multi-step forms, payment flows, and onboarding wizards are perfect for state machines. They prevent impossible states (showing confirmation before payment), make flows testable, and visualize in XState's inspector tool.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.05 -->
+<div class="topic" id="t-04-05">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.05</span>
+    <span class="topic-title">GraphQL + TypeScript</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Schema-First with graphql-codegen</h4>
+<pre class="code"><code># schema.graphql
+type User {
+  id: ID!
+  name: String!
+  email: String!
+  posts: [Post!]!
+}
+
+type Query {
+  user(id: ID!): User
+  posts: [Post!]!
+}</code></pre>
+<pre class="code"><code># codegen.yml — generates fully typed resolver types
+generates:
+  src/generated/graphql.ts:
+    schema: "schema.graphql"
+    plugins:
+      - typescript
+      - typescript-resolvers
+
+# Run: npx graphql-codegen</code></pre>
+
+    <h4>Code-First with Pothos</h4>
+<pre class="code"><code>import SchemaBuilder from "@pothos/core";
+
+const builder = new SchemaBuilder({});
+
+const UserType = builder.objectRef&lt;{
+  id: string; name: string; email: string
+}&gt;("User");
+
+builder.objectType(UserType, {
+  fields: (t) =&gt; ({
+    id: t.exposeID("id"),
+    name: t.exposeString("name"),
+    email: t.exposeString("email"),
+  }),
+});
+
+builder.queryType({
+  fields: (t) =&gt; ({
+    user: t.field({
+      type: UserType,
+      args: { id: t.arg.id({ required: true }) },
+      resolve: async (_, { id }) =&gt; ({
+        id: String(id), name: "Alice", email: "a@b.com"
+      }),
+    }),
+  }),
+});
+
+const schema = builder.toSchema();</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Generated Types Must Stay in Sync</strong>
+      <p>With schema-first, regenerate types after every schema change. Add <code>graphql-codegen --watch</code> to your dev server. Stale generated types = runtime errors that TypeScript can't catch.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Code-First Is Gaining Ground</strong>
+      <p>Pothos (formerly GiraphQL) and Nexus let you define schema and types in TypeScript directly — no separate <code>.graphql</code> files. The schema is always in sync because it <em>is</em> the code. Many teams prefer this for backend APIs.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.06 -->
+<div class="topic" id="t-04-06">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.06</span>
+    <span class="topic-title">Domain-Driven Design with TypeScript</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Value Objects</h4>
+<pre class="code"><code>class Email {
+  private constructor(private readonly value: string) {}
+  static create(email: string): Email {
+    if (!email.includes("@") || email.length &lt; 5)
+      throw new Error("Invalid email");
+    return new Email(email.toLowerCase());
+  }
+  equals(other: Email): boolean { return this.value === other.value; }
+  toString(): string { return this.value; }
+}
+
+class Money {
+  private constructor(
+    private readonly amount: number,
+    private readonly currency: "USD" | "EUR" | "GBP"
+  ) {}
+  static create(amount: number, currency: "USD" | "EUR" | "GBP"): Money {
+    if (amount &lt; 0) throw new Error("Amount cannot be negative");
+    return new Money(Math.round(amount * 100) / 100, currency);
+  }
+  add(other: Money): Money {
+    if (this.currency !== other.currency) {
+      throw new Error("Currency mismatch");
+    }
+    return Money.create(this.amount + other.amount, this.currency);
+  }
+}</code></pre>
+
+    <h4>Entities</h4>
+<pre class="code"><code>abstract class Entity&lt;T&gt; {
+  constructor(protected readonly id: T) {}
+  equals(other: Entity&lt;T&gt;): boolean {
+    return this.id === other.id;
+  }
+}
+
+class User extends Entity&lt;string&gt; {
+  private constructor(
+    id: string,
+    private _name: string,
+    private _email: Email
+  ) {
+    super(id);
+  }
+  static create(name: string, email: string): User {
+    return new User(crypto.randomUUID(), name, Email.create(email));
+  }
+  get name(): string { return this._name; }
+  changeName(newName: string): void {
+    if (newName.length &lt; 1) throw new Error("Name cannot be empty");
+    this._name = newName;
+  }
+}</code></pre>
+
+    <h4>Domain Events</h4>
+<pre class="code"><code>interface DomainEvent {
+  readonly occurredOn: Date;
+  readonly eventType: string;
+}
+
+class UserCreated implements DomainEvent {
+  readonly eventType = "UserCreated";
+  readonly occurredOn = new Date();
+  constructor(readonly userId: string, readonly email: string) {}
+}
+
+class UserNameChanged implements DomainEvent {
+  readonly eventType = "UserNameChanged";
+  readonly occurredOn = new Date();
+  constructor(
+    readonly userId: string,
+    readonly oldName: string,
+    readonly newName: string
+  ) {}
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Over-Engineering DDD</strong>
+      <p>Not every project needs full DDD. Value Objects and Entities shine in complex domains (finance, healthcare). For simple CRUD apps, they add unnecessary abstraction. Use DDD patterns where domain logic is actually complex.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Private Constructors + Factory Methods</strong>
+      <p>The <code>private constructor</code> + <code>static create()</code> pattern forces all creation through validation. This is a core DDD practice — it makes invalid state unrepresentable, which is TypeScript's greatest strength.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.07 -->
+<div class="topic" id="t-04-07">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.07</span>
+    <span class="topic-title">Functional Programming Patterns</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Pipe and Compose</h4>
+<pre class="code"><code>function pipe&lt;A, B&gt;(fn1: (a: A) =&gt; B): (a: A) =&gt; B;
+function pipe&lt;A, B, C&gt;(
+  fn1: (a: A) =&gt; B,
+  fn2: (b: B) =&gt; C
+): (a: A) =&gt; C;
+function pipe&lt;A, B, C, D&gt;(
+  fn1: (a: A) =&gt; B,
+  fn2: (b: B) =&gt; C,
+  fn3: (c: C) =&gt; D
+): (a: A) =&gt; D;
+function pipe(...fns: Function[]) {
+  return (value: unknown) =&gt; fns.reduce((acc, fn) =&gt; fn(acc), value);
+}
+
+const processUser = pipe(
+  (name: string) =&gt; name.trim(),
+  (name: string) =&gt; name.toLowerCase(),
+  (name: string) =&gt; `user_${name}`
+);
+processUser("  ALICE  ");
+// "user_alice"</code></pre>
+
+    <h4>Option/Maybe Type</h4>
+<pre class="code"><code>type None = { _tag: "None" };
+type Some&lt;A&gt; = { _tag: "Some"; value: A };
+type Option&lt;A&gt; = None | Some&lt;A&gt;;
+
+const none: None = { _tag: "None" };
+const some = &lt;A,&gt;(value: A): Option&lt;A&gt; =&gt;
+  ({ _tag: "Some", value });
+
+function map&lt;A, B&gt;(
+  opt: Option&lt;A&gt;,
+  fn: (a: A) =&gt; B
+): Option&lt;B&gt; {
+  return opt._tag === "None" ? none : some(fn(opt.value));
+}
+
+function getOrElse&lt;A&gt;(opt: Option&lt;A&gt;, defaultValue: A): A {
+  return opt._tag === "None" ? defaultValue : opt.value;
+}
+
+function findUser(id: string): Option&lt;{ name: string }&gt; {
+  if (id === "1") return some({ name: "Alice" });
+  return none;
+}
+const userName = getOrElse(
+  map(findUser("1"), u =&gt; u.name),
+  "Unknown"
+); // "Alice"</code></pre>
+
+    <h4>Either Type (Result)</h4>
+<pre class="code"><code>type Left&lt;E&gt; = { _tag: "Left"; error: E };
+type Right&lt;A&gt; = { _tag: "Right"; value: A };
+type Either&lt;E, A&gt; = Left&lt;E&gt; | Right&lt;A&gt;;
+
+const left = &lt;E,&gt;(error: E): Either&lt;E, never&gt; =&gt;
+  ({ _tag: "Left", error });
+const right = &lt;A,&gt;(value: A): Either&lt;never, A&gt; =&gt;
+  ({ _tag: "Right", value });
+
+function parseJSON(input: string): Either&lt;string, unknown&gt; {
+  try { return right(JSON.parse(input)); }
+  catch { return left("Invalid JSON"); }
+}</code></pre>
+
+    <h4>Using fp-ts</h4>
+<pre class="code"><code>import { pipe } from "fp-ts/function";
+import * as O from "fp-ts/Option";
+import * as A from "fp-ts/Array";
+
+const result = pipe(
+  [1, 2, 3, 4, 5],
+  A.filter((n) =&gt; n % 2 === 0), // [2, 4]
+  A.map((n) =&gt; n * 10),  // [20, 40]
+  A.head,                 // O.some(20)
+  O.getOrElse(() =&gt; 0)   // 20
+);</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: fp-ts Has a Steep Learning Curve</strong>
+      <p><code>fp-ts</code> is powerful but brings Haskell-style abstractions (Functors, Monads) to TypeScript. For most teams, hand-rolled <code>Result</code>/<code>Option</code> types or <code>neverthrow</code> provide 80% of the value with 20% of the complexity.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Railway-Oriented Programming</strong>
+      <p>Chain operations that can fail using <code>Either</code>/<code>Result</code>: <code>validateInput → parseData → saveToDb</code>. Each step returns <code>Either&lt;Error, T&gt;</code>. If any step fails, the error short-circuits through the rest of the pipeline.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.08 -->
+<div class="topic" id="t-04-08">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.08</span>
+    <span class="topic-title">Advanced React Patterns</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Compound Component Pattern</h4>
+<pre class="code"><code>import React, { createContext, useContext, useState } from "react";
+
+interface AccordionContext {
+  openIndex: number | null;
+  toggle: (index: number) =&gt; void;
+}
+
+const AccordionCtx = createContext&lt;AccordionContext | null&gt;(null);
+
+function useAccordion() {
+  const ctx = useContext(AccordionCtx);
+  if (!ctx) throw new Error("Must be used within Accordion");
+  return ctx;
+}
+
+function Accordion({ children }: { children: React.ReactNode }) {
+  const [openIndex, setOpenIndex] = useState&lt;number | null&gt;(null);
+  const toggle = (index: number) =&gt;
+    setOpenIndex((prev) =&gt; (prev === index ? null : index));
+  return (
+    &lt;AccordionCtx.Provider value={{ openIndex, toggle }}&gt;
+      &lt;div className="accordion"&gt;{children}&lt;/div&gt;
+    &lt;/AccordionCtx.Provider&gt;
+  );
+}
+
+function AccordionItem({ index, title, children }: {
+  index: number; title: string; children: React.ReactNode;
+}) {
+  const { openIndex, toggle } = useAccordion();
+  return (
+    &lt;div&gt;
+      &lt;button onClick={() =&gt; toggle(index)}&gt;{title}&lt;/button&gt;
+      {openIndex === index &amp;&amp; &lt;div&gt;{children}&lt;/div&gt;}
+    &lt;/div&gt;
+  );
+}
+
+Accordion.Item = AccordionItem;
+// Usage:
+// &lt;Accordion&gt;
+//   &lt;Accordion.Item index={0} title="..."&gt;
+//     ...content...
+//   &lt;/Accordion.Item&gt;
+// &lt;/Accordion&gt;</code></pre>
+
+    <h4>Polymorphic <code>as</code> Prop</h4>
+<pre class="code"><code>type AsProp&lt;C extends React.ElementType&gt; = { as?: C };
+type PolymorphicProps&lt;
+  C extends React.ElementType,
+  Props = {}
+&gt; =
+  Props &amp;
+  AsProp&lt;C&gt; &amp;
+  Omit&lt;
+    React.ComponentPropsWithoutRef&lt;C&gt;,
+    keyof (AsProp&lt;C&gt; &amp; Props)
+  &gt;;
+
+type TextProps = { color?: string; bold?: boolean };
+
+function Text&lt;C extends React.ElementType = "span"&gt;({
+  as, color, bold, children, ...rest
+}: PolymorphicProps&lt;C, TextProps&gt; &amp; { children: React.ReactNode }) {
+  const Component = as || "span";
+  return (
+    &lt;Component
+      style={{
+        color,
+        fontWeight: bold ? "bold" : "normal",
+      }}
+      {...rest}
+    &gt;
+      {children}
+    &lt;/Component&gt;
+  );
+}
+
+// &lt;Text as="h1" color="blue"&gt;Title&lt;/Text&gt;
+// ← renders &lt;h1&gt;
+// &lt;Text as="a" href="/about"&gt;Link&lt;/Text&gt;
+// ← renders &lt;a&gt; with href
+// &lt;Text bold&gt;Default span&lt;/Text&gt;
+// ← renders &lt;span&gt;</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Compound Components + Tree Shaking</strong>
+      <p>Attaching sub-components as properties (<code>Accordion.Item = ...</code>) can prevent tree shaking in some bundlers. For library code, export sub-components separately and use a namespace re-export object.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Headless UI Libraries</strong>
+      <p>Radix UI, Headless UI, and Ark UI all use compound component and polymorphic patterns. Understanding these patterns lets you build and customize complex UI components with full type safety.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.09 -->
+<div class="topic" id="t-04-09">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.09</span>
+    <span class="topic-title">Publishing TypeScript Libraries</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Project Structure</h4>
+<pre class="code"><code>my-lib/
+├── src/
+│   ├── index.ts          ← Main entry, re-exports public API
+│   ├── parser.ts
+│   └── utils.ts
+├── tsconfig.json
+├── tsup.config.ts         ← Bundler config
+├── package.json
+└── .changeset/            ← Versioning</code></pre>
+
+    <h4>Bundling with tsup</h4>
+<pre class="code"><code>// tsup.config.ts
+import { defineConfig } from "tsup";
+export default defineConfig({
+  entry: ["src/index.ts"],
+  format: ["cjs", "esm"],  // Dual CJS + ESM output
+  dts: true,        // Generate .d.ts files
+  splitting: false,
+  sourcemap: true,
+  clean: true,
+});</code></pre>
+
+    <h4>package.json Exports Map</h4>
+<pre class="code"><code>{
+  "name": "my-lib",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": ["dist"]
+}</code></pre>
+
+    <h4>Changesets for Versioning</h4>
+<pre class="code"><code>npx changeset init      # Initialize
+npx changeset           # Create a changeset (describe what changed)
+npx changeset version   # Bump versions
+npx changeset publish   # Publish to npm</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: "types" Must Come First in exports</strong>
+      <p>In the exports map, <code>"types"</code> must be the first key in each condition block. TypeScript resolves conditions top-to-bottom and stops at the first match. Putting <code>"default"</code> before <code>"types"</code> breaks type resolution.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: tsup Is the Standard</strong>
+      <p><code>tsup</code> (built on esbuild) is the de facto bundler for TypeScript libraries. It handles CJS/ESM dual builds, declaration files, and source maps in one tool. Alternatives include <code>unbuild</code> and <code>pkgroll</code>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.10 -->
+<div class="topic" id="t-04-10">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.10</span>
+    <span class="topic-title">CI/CD for TypeScript Projects</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>GitHub Actions Workflow</h4>
+<pre class="code"><code># .github/workflows/ci.yml
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request: { branches: [main] }
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: "pnpm" }
+      - run: pnpm install --frozen-lockfile
+      - name: Type Check
+        run: pnpm tsc --noEmit
+      - name: Lint
+        run: pnpm eslint .
+      - name: Test
+        run: pnpm vitest run
+      - name: Size Check
+        run: pnpm size-limit
+      - name: Build
+        run: pnpm build</code></pre>
+
+    <h4>Size-Limit Configuration</h4>
+<pre class="code"><code>// package.json
+{
+  "size-limit": [
+    { "path": "dist/index.js", "limit": "10 KB" }
+  ]
+}</code></pre>
+
+    <h4>Build Caching with Turborepo</h4>
+<pre class="code"><code>// turbo.json
+{
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"],
+      "cache": true // Only rebuild if inputs changed
+    }
+  }
+}</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: tsc --noEmit in CI Is Non-Negotiable</strong>
+      <p>Never skip type checking in CI, even if your bundler (Vite, esbuild) compiles TypeScript — bundlers strip types without checking them. <code>tsc --noEmit</code> catches type errors that bundlers ignore.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Layered CI Pipeline</strong>
+      <p>Run checks from fastest to slowest: <strong>1.</strong> Lint (seconds) → <strong>2.</strong> Type check (seconds) → <strong>3.</strong> Unit tests (seconds–minutes) → <strong>4.</strong> Build (minutes) → <strong>5.</strong> E2E tests (minutes). Fail fast on cheap checks.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.11 -->
+<div class="topic" id="t-04-11">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.11</span>
+    <span class="topic-title">Type System Internals</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Structural Typing</h4>
+<pre class="code"><code>interface Point { x: number; y: number; }
+interface Coordinate { x: number; y: number; }
+
+// Fully compatible despite different names
+// — same shape
+const p: Point = { x: 1, y: 2 };
+const c: Coordinate = p; // ✅
+
+function printPoint(point: Point) {
+  console.log(point.x, point.y);
+}
+printPoint({ x: 5, y: 10 }); // ✅ Shape matches</code></pre>
+
+    <h4>Widening and Narrowing</h4>
+<pre class="code"><code>// WIDENING: TS widens literal types in certain contexts
+let x = "hello"; // type: string (widened)
+const y = "hello";
+// type: "hello" (literal — const prevents widening)
+const obj = { name: "Alice" };
+// { name: string } (widened)
+const obj2 = { name: "Alice" } as const;
+// { readonly name: "Alice" }
+
+// NARROWING: TS narrows types based on control flow
+function process(value: string | number) {
+  if (typeof value === "string") {
+    value.toUpperCase(); // string here
+  } else {
+    value.toFixed(2); // number here
+  }
+}</code></pre>
+
+    <h4>Excess Property Checks</h4>
+<pre class="code"><code>interface Options { width: number; height: number; }
+
+// Direct object literal — flags extra properties
+// const opts: Options = { width: 100, height: 50, color: "red" }; // ❌
+
+// But assigning from a variable skips the check:
+const config = { width: 100, height: 50, color: "red" };
+const opts2: Options = config; // ✅ No error
+
+// Excess property checks only apply to
+// "fresh" object literals.</code></pre>
+
+    <h4>Fresh Literal Types</h4>
+<pre class="code"><code>function configure(opts: { debug?: boolean; verbose?: boolean }) {}
+
+// configure({ debug: true, verbos: true }); // ❌ "Did you mean 'verbose'?"
+
+const settings = { debug: true, verbos: true };
+configure(settings);
+// ✅ No excess property check on stale objects</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: Structural Typing Allows Extra Properties</strong>
+      <p>TypeScript's structural typing means any object with <em>at least</em> the required properties is assignable. This is by design but can surprise developers from nominally-typed languages (Java, C#). Use branded types when you need stricter separation.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Understanding Compiler Error Messages</strong>
+      <p>Most confusing TS errors come from structural typing and excess property checks. When you see "is not assignable to" errors, check: Is it a fresh literal? Is there a structural mismatch? Is a property accidentally optional? Understanding these internals makes debugging 10x faster.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 04.12 -->
+<div class="topic" id="t-04-12">
+  <div class="topic-header" onclick="toggleTopic(this)">
+    <span class="topic-num">04.12</span>
+    <span class="topic-title">Contributing to DefinitelyTyped</span>
+    <span class="topic-toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <h4>Writing .d.ts for an Untyped Library</h4>
+<pre class="code"><code>// types/string-utils/index.d.ts
+declare module "string-utils" {
+  export function capitalize(str: string): string;
+  export function truncate(str: string, maxLength: number): string;
+  export function slugify(str: string): string;
+
+  export interface StringUtilsConfig {
+    locale?: string;
+    ellipsis?: string;
+  }
+  export function configure(config: StringUtilsConfig): void;
+}</code></pre>
+
+    <h4>DefinitelyTyped Structure</h4>
+<pre class="code"><code>DefinitelyTyped/
+└── types/
+    └── string-utils/
+        ├── index.d.ts             ← Type declarations
+        ├── string-utils-tests.ts  ← Type tests
+        └── tsconfig.json</code></pre>
+
+    <h4>Type Tests</h4>
+<pre class="code"><code>// string-utils-tests.ts
+import { capitalize, truncate, slugify, configure } from "string-utils";
+
+// These should compile without error:
+const cap: string = capitalize("hello");
+const trunc: string = truncate("hello world", 5);
+configure({ locale: "en-US" });
+
+// @ts-expect-error — wrong argument type
+capitalize(123);
+
+// @ts-expect-error — missing required param
+truncate("hello");</code></pre>
+
+    <h4>dtslint — Lint Before Submitting</h4>
+<pre class="code"><code># npx dtslint types/string-utils
+# Checks:
+# - Valid TypeScript
+# - Tests compile correctly
+# - @ts-expect-error lines produce errors
+# - Style rules (no any, etc.)</code></pre>
+
+    <div class="callout gotcha">
+      <strong>⚠️ Gotcha: DefinitelyTyped Has Strict Review</strong>
+      <p>PRs to DefinitelyTyped are reviewed by automated bots and community maintainers. Common rejection reasons: missing tests, using <code>any</code>, not matching the library's actual API. Always test your types against real usage before submitting.</p>
+    </div>
+
+    <div class="callout pattern">
+      <strong>✦ Real-World: Start with Your Own Project</strong>
+      <p>Before contributing to DefinitelyTyped, practice by creating <code>.d.ts</code> files for untyped libraries in your own project's <code>types/</code> directory. This is practical — you get types immediately — and teaches the same skills needed for DT contributions.</p>
+    </div>
+  </div>
+</div>
+
+</main>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     PROJECTS — Organized by Level
+     ═══════════════════════════════════════════════════ -->
+<section class="projects-section" id="projects">
+  <h2>Practice <span style="color:var(--accent)">Projects</span></h2>
+  <p class="projects-sub">Hands-on projects for each level — check off tasks as you complete them. Progress is saved in your browser.</p>
+
+  <!-- LEVEL 01 Projects -->
+  <div class="project-level-group">
+    <h3><span class="pl-badge beginner">Level 01</span> Beginner Projects</h3>
+    <div class="projects-grid">
+
+      <div class="project-card beginner" data-project="p-01-01">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>CLI Todo App</h4>
+        </div>
+        <p class="project-card-desc">Build a command-line todo list using Node.js + TypeScript. Practice types, interfaces, and basic I/O.</p>
+        <div class="project-progress"><span class="prog-text">0 / 6</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Initialize project with tsconfig.json</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Define Todo interface (id, title, done, createdAt)</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Implement add, remove, toggle functions</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Save/load data from JSON file with typed FS operations</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Add enum for filter modes (All, Active, Done)</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Handle edge cases with union types for errors</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card beginner" data-project="p-01-02">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Type-Safe Calculator</h4>
+        </div>
+        <p class="project-card-desc">A calculator with strictly typed operations, error handling, and input validation.</p>
+        <div class="project-progress"><span class="prog-text">0 / 5</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Define Operation type ("add" | "sub" | "mul" | "div")</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Create calculate function with typed params &amp; return</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Handle division-by-zero with Result type</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Add history tracking with typed array</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Write type-safe unit tests</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card beginner" data-project="p-01-03">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Quiz Game</h4>
+        </div>
+        <p class="project-card-desc">A terminal quiz game with typed questions, scores, and categories.</p>
+        <div class="project-progress"><span class="prog-text">0 / 5</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Define Question, Answer, and Category interfaces</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Create typed question bank with tuples for options</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Implement scoring with accumulator function</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Add difficulty enum (Easy, Medium, Hard)</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Display results with formatted output typing</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- LEVEL 02 Projects -->
+  <div class="project-level-group">
+    <h3><span class="pl-badge intermediate">Level 02</span> Intermediate Projects</h3>
+    <div class="projects-grid">
+
+      <div class="project-card intermediate" data-project="p-02-01">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Generic Data Store</h4>
+        </div>
+        <p class="project-card-desc">Build an in-memory generic CRUD data store with full type inference and validation.</p>
+        <div class="project-progress"><span class="prog-text">0 / 6</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Create generic Store&lt;T extends { id: string }&gt; class</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Implement CRUD with Partial&lt;T&gt; for updates</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Add typed query builder (where, orderBy, limit)</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Add event emitter with discriminated union events</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Validate with user-defined type guards</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Write test suite with jest.Mocked&lt;Store&gt;</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card intermediate" data-project="p-02-02">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>REST API with Express</h4>
+        </div>
+        <p class="project-card-desc">Type-safe Express REST API with decorators, middleware typing, and error handling.</p>
+        <div class="project-progress"><span class="prog-text">0 / 7</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Set up Express + TypeScript + ts-node-dev</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Augment Express Request with user &amp; requestId</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Create typed route handlers with generics</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Implement Result&lt;T, E&gt; error handling</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Add Zod middleware for request validation</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Type environment variables with ProcessEnv augmentation</span></li>
+          <li data-task="7"><span class="check-box">✓</span><span class="check-label">Add async error wrapper with proper typing</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card intermediate" data-project="p-02-03">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Async Task Queue</h4>
+        </div>
+        <p class="project-card-desc">A typed async task queue with concurrency control, retries, and typed events.</p>
+        <div class="project-progress"><span class="prog-text">0 / 5</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Define Task&lt;T&gt; generic with Promise return</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Implement concurrency limiter with generic queue</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Add typed retry logic with exponential backoff</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Emit typed events (enqueued, started, completed, failed)</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Handle abort with AbortController typing</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- LEVEL 03 Projects -->
+  <div class="project-level-group">
+    <h3><span class="pl-badge advanced">Level 03</span> Advanced Projects</h3>
+    <div class="projects-grid">
+
+      <div class="project-card advanced" data-project="p-03-01">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Type-Safe ORM Layer</h4>
+        </div>
+        <p class="project-card-desc">Build a mini Prisma-like ORM with mapped types, conditional types, and recursive query builders.</p>
+        <div class="project-progress"><span class="prog-text">0 / 6</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Define schema types with branded column types</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Build mapped type for Model → CRUD operations</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Implement DeepPartial &amp; DeepReadonly for queries</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Create recursive Where&lt;T&gt; conditional filter type</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Add relation types with nested include inference</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Validate with Zod schemas derived from model types</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card advanced" data-project="p-03-02">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>React Component Library</h4>
+        </div>
+        <p class="project-card-desc">A typed React component library with polymorphic components, compound patterns, and Storybook.</p>
+        <div class="project-progress"><span class="prog-text">0 / 7</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Set up with Vite + React + tsup for bundling</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Build polymorphic Box component with as prop</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Create compound Accordion with context typing</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Add discriminated union props for Alert variants</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Type custom hooks with generic return tuples</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Write type tests with expectTypeOf (Vitest)</span></li>
+          <li data-task="7"><span class="check-box">✓</span><span class="check-label">Configure package.json exports with dual CJS/ESM</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card advanced" data-project="p-03-03">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Type-Level Sudoku Validator</h4>
+        </div>
+        <p class="project-card-desc">Solve puzzles at the type level — recursive types, tuple manipulation, and type arithmetic.</p>
+        <div class="project-progress"><span class="prog-text">0 / 5</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Represent a 9×9 grid as a tuple-of-tuples type</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Extract rows, columns, and 3×3 boxes at type level</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Build HasDuplicate&lt;T&gt; recursive uniqueness checker</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Compose ValidateGrid&lt;G&gt; that checks all constraints</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Test with valid/invalid grids using @ts-expect-error</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- LEVEL 04 Projects -->
+  <div class="project-level-group">
+    <h3><span class="pl-badge pro">Level 04</span> Pro Projects</h3>
+    <div class="projects-grid">
+
+      <div class="project-card pro" data-project="p-04-01">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>Full-Stack Monorepo</h4>
+        </div>
+        <p class="project-card-desc">Production monorepo with shared types, API, web app, Turborepo orchestration, and CI/CD.</p>
+        <div class="project-progress"><span class="prog-text">0 / 8</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Set up pnpm workspaces + Turborepo + project references</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Create @myapp/shared with branded types &amp; Zod schemas</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Build @myapp/api with NestJS + typed decorators</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Build @myapp/web with Next.js + typed routes</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Add XState state machine for order flow</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Set up GitHub Actions CI with layered pipeline</span></li>
+          <li data-task="7"><span class="check-box">✓</span><span class="check-label">Add custom ESLint rule for domain conventions</span></li>
+          <li data-task="8"><span class="check-box">✓</span><span class="check-label">Publish @myapp/shared as typed npm package with tsup</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card pro" data-project="p-04-02">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>GraphQL Code Generator Plugin</h4>
+        </div>
+        <p class="project-card-desc">Write a custom graphql-codegen plugin that generates type-safe React hooks from a schema.</p>
+        <div class="project-progress"><span class="prog-text">0 / 6</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Parse GraphQL schema with @graphql-tools</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Generate TypeScript types for all schema types</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Generate typed useQuery/useMutation hooks</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Handle nested types and circular references</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Add configurable output format options</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Write integration tests with snapshot testing</span></li>
+        </ul>
+      </div>
+
+      <div class="project-card pro" data-project="p-04-03">
+        <div class="project-card-header">
+          <span class="project-level-dot"></span>
+          <h4>DDD Event Sourcing System</h4>
+        </div>
+        <p class="project-card-desc">Domain-driven design with event sourcing, CQRS, value objects, aggregates, and typed domain events.</p>
+        <div class="project-progress"><span class="prog-text">0 / 7</span><div class="project-progress-bar"><div class="project-progress-fill"></div></div></div>
+        <ul class="project-checklist">
+          <li data-task="1"><span class="check-box">✓</span><span class="check-label">Define branded entity IDs and value objects</span></li>
+          <li data-task="2"><span class="check-box">✓</span><span class="check-label">Create aggregate root with typed domain events</span></li>
+          <li data-task="3"><span class="check-box">✓</span><span class="check-label">Build event store with discriminated union events</span></li>
+          <li data-task="4"><span class="check-box">✓</span><span class="check-label">Implement CQRS: typed command/query handlers</span></li>
+          <li data-task="5"><span class="check-box">✓</span><span class="check-label">Add saga orchestrator with state machine typing</span></li>
+          <li data-task="6"><span class="check-box">✓</span><span class="check-label">Implement event replay and snapshot restoration</span></li>
+          <li data-task="7"><span class="check-box">✓</span><span class="check-label">Write FP-style pipeline combinators (pipe, Either)</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="resources" id="resources">
+  <h2>Learn from the <span style="color:var(--accent3)">Best Sources</span></h2>
+  <div class="resource-grid" style="max-width:1100px;margin:0 auto;padding:0 2rem;">
+    <div class="resource-card">
+      <h4>Official TypeScript Handbook</h4>
+      <p>The definitive guide from the TypeScript team. Covers every feature with clear examples.</p>
+      <a href="https://www.typescriptlang.org/docs/handbook/" target="_blank" rel="noopener">typescriptlang.org/docs/handbook</a>
+    </div>
+    <div class="resource-card">
+      <h4>TypeScript Deep Dive</h4>
+      <p>Free online book by Basarat Ali Syed. Goes deeper than the official docs on many topics.</p>
+      <a href="https://basarat.gitbook.io/typescript/" target="_blank" rel="noopener">basarat.gitbook.io/typescript</a>
+    </div>
+    <div class="resource-card">
+      <h4>Total TypeScript by Matt Pocock</h4>
+      <p>Interactive exercises from basic to wizard-level. The best resource for leveling up your type skills.</p>
+      <a href="https://www.totaltypescript.com/" target="_blank" rel="noopener">totaltypescript.com</a>
+    </div>
+    <div class="resource-card">
+      <h4>Type Challenges</h4>
+      <p>Collection of TypeScript type challenges. Practice type-level programming with increasing difficulty.</p>
+      <a href="https://github.com/type-challenges/type-challenges" target="_blank" rel="noopener">github.com/type-challenges</a>
+    </div>
+    <div class="resource-card">
+      <h4>TypeScript Playground</h4>
+      <p>Write, test, and share TypeScript code in the browser. Essential for experimenting and debugging types.</p>
+      <a href="https://www.typescriptlang.org/play" target="_blank" rel="noopener">typescriptlang.org/play</a>
+    </div>
+    <div class="resource-card">
+      <h4>Effective TypeScript (Book)</h4>
+      <p>62 specific ways to improve your TypeScript by Dan Vanderkam. Practical, actionable advice.</p>
+      <a href="https://effectivetypescript.com/" target="_blank" rel="noopener">effectivetypescript.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>TypeScript Mastery Guide — Built with ♥ for developers who want to truly understand the type system.</p>
+</footer>
+
+<!-- MOBILE SIDEBAR TOGGLE -->
+<button class="sidebar-toggle" id="sidebarToggle" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
